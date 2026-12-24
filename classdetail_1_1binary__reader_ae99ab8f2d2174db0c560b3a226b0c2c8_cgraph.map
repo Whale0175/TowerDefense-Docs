@@ -1,0 +1,30 @@
+<map id="detail::binary_reader::get_to" name="detail::binary_reader::get_to">
+<area shape="rect" id="Node000001" title="get_to read into a primitive type" alt="" coords="5,219,144,259"/>
+<area shape="rect" id="Node000002" href="$classdetail_1_1parse__error.html#a07046ea9f33d28f120af188ed674d6df" title="create a parse error exception" alt="" coords="202,173,329,213"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,220,188,209,189,214,145,225"/>
+<area shape="rect" id="Node000011" href="$classdetail_1_1binary__reader.html#a39c740811882a0023f6386858a5d5270" title=" " alt="" coords="192,263,339,303"/>
+<area shape="poly" id="edge16_Node000001_Node000011" title=" " alt="" coords="145,252,179,260,178,265,144,257"/>
+<area shape="rect" id="Node000003" href="$namespacedetail.html#a266fb3d4bf633ad6c506434cc91164da" title=" " alt="" coords="605,238,705,263"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="295,171,337,148,386,129,430,119,467,113,502,115,545,130,577,149,604,174,642,225,637,228,600,177,573,153,543,134,501,120,467,118,431,124,387,135,339,153,297,176"/>
+<area shape="rect" id="Node000006" href="$classdetail_1_1exception.html#a6b4a786b5c1c25dd3edaceb1bf2d5120" title=" " alt="" coords="403,144,528,184"/>
+<area shape="poly" id="edge8_Node000002_Node000006" title=" " alt="" coords="329,181,389,172,390,178,329,187"/>
+<area shape="rect" id="Node000007" href="$classdetail_1_1exception.html#a8f1eb56b9964c8dd84d89d0da98d883b" title=" " alt="" coords="387,209,544,234"/>
+<area shape="poly" id="edge9_Node000002_Node000007" title=" " alt="" coords="329,200,373,206,372,211,329,205"/>
+<area shape="rect" id="Node000008" href="$classdetail_1_1parse__error.html#a7703a00cc97c4590e56254b62b479ff5" title=" " alt="" coords="402,29,529,69"/>
+<area shape="poly" id="edge11_Node000002_Node000008" title=" " alt="" coords="285,171,329,130,385,86,405,74,408,78,388,90,333,134,288,175"/>
+<area shape="rect" id="Node000010" href="$classdetail_1_1parse__error.html#a19cdccb06cba79d7b4efc51f501ced8b" title=" " alt="" coords="402,259,529,299"/>
+<area shape="poly" id="edge14_Node000002_Node000010" title=" " alt="" coords="312,211,388,244,403,251,401,256,386,249,310,216"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="625,239,618,230,622,220,634,214,655,211,680,215,690,224,687,228,677,220,655,217,636,219,626,223,623,229,629,236"/>
+<area shape="rect" id="Node000004" href="$namespacedetail.html#a89f967b745cf8df11ba9d59f93d97753" title=" " alt="" coords="773,201,901,226"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="704,238,760,226,761,231,706,243"/>
+<area shape="rect" id="Node000005" href="$namespacedetail.html#ac185140ed8c8fcc07a302a890b714b0d" title=" " alt="" coords="765,274,908,299"/>
+<area shape="poly" id="edge6_Node000003_Node000005" title=" " alt="" coords="706,258,760,269,759,274,704,263"/>
+<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="807,202,800,192,804,183,816,176,837,174,862,178,872,186,869,190,859,182,837,179,818,181,808,186,805,192,811,199"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="807,275,800,266,804,256,816,250,837,247,862,251,872,260,869,264,859,256,837,253,818,255,808,259,805,265,811,272"/>
+<area shape="poly" id="edge10_Node000007_Node000003" title=" " alt="" coords="545,231,592,238,591,244,544,236"/>
+<area shape="rect" id="Node000009" href="$classdetail_1_1exception.html#a528d6bc77e88490bbb84cde2222b7ff0" title=" " alt="" coords="592,29,717,69"/>
+<area shape="poly" id="edge12_Node000008_Node000009" title=" " alt="" coords="529,47,578,47,578,52,529,52"/>
+<area shape="poly" id="edge13_Node000009_Node000009" title=" " alt="" coords="620,30,618,20,624,11,636,5,655,3,676,6,688,13,685,17,674,11,655,8,637,10,627,15,623,21,625,28"/>
+<area shape="poly" id="edge15_Node000010_Node000003" title=" " alt="" coords="528,267,591,257,591,263,529,272"/>
+<area shape="poly" id="edge17_Node000011_Node000003" title=" " alt="" coords="336,300,383,310,435,316,490,316,543,308,587,291,624,269,627,273,589,296,545,313,490,322,435,321,382,315,335,305"/>
+</map>

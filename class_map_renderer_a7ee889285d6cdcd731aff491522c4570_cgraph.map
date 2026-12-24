@@ -1,0 +1,6 @@
+<map id="MapRenderer::drawWallPreview" name="MapRenderer::drawWallPreview">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,209,55"/>
+<area shape="rect" id="Node000002" href="$_wall_cards_8h.html#a5cfa59b3b2ef5e61159f783bfddc876c" title=" " alt="" coords="257,29,389,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,39,244,39,244,45,210,45"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="288,31,280,21,284,11,299,5,323,3,353,6,365,15,362,20,351,11,323,8,300,10,288,15,286,20,292,28"/>
+</map>

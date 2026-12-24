@@ -1,0 +1,12 @@
+<map id="detail::dtoa_impl::get_cached_power_for_binary_exponent" name="detail::dtoa_impl::get_cached_power_for_binary_exponent">
+<area shape="rect" id="Node000001" title=" " alt="" coords="352,39,503,94"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="457,28,446,21,427,18,411,20,401,25,396,31,396,39,391,39,391,29,398,20,410,15,427,13,448,16,460,23"/>
+<area shape="rect" id="Node000002" href="$namespacedetail_1_1dtoa__impl.html#ad549352ed1a9676a092d143a2daa3dee" title=" " alt="" coords="179,47,304,87"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="338,69,304,69,304,64,338,64"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="270,35,260,28,241,25,225,27,215,32,212,38,213,46,208,47,206,37,212,28,223,22,241,20,262,23,273,30"/>
+<area shape="rect" id="Node000003" href="$namespacedetail_1_1dtoa__impl.html#abdf6bc05c54068a5930f66c2e803e8b8" title=" " alt="" coords="5,5,131,45"/>
+<area shape="poly" id="edge4_Node000002_Node000003" title=" " alt="" coords="164,51,130,43,131,38,166,46"/>
+<area shape="rect" id="Node000004" href="$namespacedetail.html#a3f0588f1a546b169113e6e1e293168f4" title="generates a decimal representation of the floating&#45;point number value in [first, last)." alt="" coords="13,94,123,119"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="166,87,124,97,123,91,165,82"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="98,84,90,76,68,73,50,75,40,79,38,85,44,92,39,95,33,86,36,76,48,70,68,67,92,71,102,80"/>
+</map>

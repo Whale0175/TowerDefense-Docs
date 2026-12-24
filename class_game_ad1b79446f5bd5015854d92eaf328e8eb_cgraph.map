@@ -1,0 +1,10 @@
+<map id="Game::toggleCarriedTower" name="Game::toggleCarriedTower">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,43,180,68"/>
+<area shape="rect" id="Node000002" href="$class_game.html#a569d6d7d30d6f83b472124426b3c97c7" title=" " alt="" coords="228,5,367,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="162,40,214,30,215,36,163,45"/>
+<area shape="rect" id="Node000003" href="$_save_data_8cpp.html#ae6b3b3dac8d894d11a6e9d04eed2193b" title=" " alt="" coords="241,79,353,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="166,65,228,77,227,82,165,71"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="268,80,262,70,265,61,277,54,297,52,322,56,332,64,328,68,319,60,297,57,279,59,269,64,267,70,272,77"/>
+<area shape="rect" id="Node000004" href="$classbasic__json.html#a747556bff4401cf0630974fb099a70a2" title=" " alt="" coords="415,79,536,104"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="354,89,401,89,401,94,354,94"/>
+</map>

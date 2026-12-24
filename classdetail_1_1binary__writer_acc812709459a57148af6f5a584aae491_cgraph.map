@@ -1,0 +1,21 @@
+<map id="detail::binary_writer::write_bjdata_ndarray" name="detail::binary_writer::write_bjdata_ndarray">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,90,155,130"/>
+<area shape="rect" id="Node000002" href="$structjson__sax.html#a3355ecd7e3e9806dcb80b2f8842b82ce" title="an object key was read" alt="" coords="219,5,321,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,88,201,48,229,34,231,39,204,52,123,92"/>
+<area shape="rect" id="Node000003" href="$classdetail_1_1binary__writer.html#a16f4a052a5ed6be1369723de1e31d429" title=" " alt="" coords="630,145,765,185"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="154,92,240,80,344,72,457,74,514,80,569,91,617,110,659,135,657,139,615,115,567,97,513,85,457,79,344,77,240,85,155,98"/>
+<area shape="rect" id="Node000004" href="$classdetail_1_1binary__writer.html#a377616a7e3ca05a134a4cbbed79e3db8" title=" " alt="" coords="203,130,337,170"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="137,127,190,139,189,145,136,133"/>
+<area shape="poly" id="edge7_Node000004_Node000001" title=" " alt="" coords="213,132,168,122,169,117,214,127"/>
+<area shape="poly" id="edge11_Node000004_Node000004" title=" " alt="" coords="234,130,232,120,238,111,251,105,270,103,292,106,305,114,302,118,291,111,270,109,252,111,241,115,237,121,239,129"/>
+<area shape="rect" id="Node000005" href="$classdetail_1_1binary__writer.html#a2822d4a58bbb0dc2198686da430e8906" title=" " alt="" coords="409,106,544,146"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="337,140,395,133,396,138,338,145"/>
+<area shape="rect" id="Node000006" href="$classdetail_1_1binary__writer.html#ab4f174660b2ad22a9ac900f9e7cce278" title="determine the type prefix of container values" alt="" coords="409,250,544,290"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="295,168,336,202,387,236,399,242,397,247,384,240,333,206,291,172"/>
+<area shape="rect" id="Node000008" href="$classdetail_1_1binary__writer.html#af434d7b5b2881a474577e9fcf090977d" title=" " alt="" coords="385,171,568,225"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="338,163,373,171,371,176,337,168"/>
+<area shape="rect" id="Node000007" href="$classdetail_1_1binary__writer.html#ab695ec5f8626b333a681c15adf5ab5e4" title=" " alt="" coords="616,213,779,253"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="544,256,602,246,603,251,545,261"/>
+<area shape="poly" id="edge10_Node000008_Node000003" title=" " alt="" coords="568,182,616,174,617,179,569,187"/>
+<area shape="poly" id="edge9_Node000008_Node000007" title=" " alt="" coords="569,210,603,215,602,220,568,215"/>
+</map>

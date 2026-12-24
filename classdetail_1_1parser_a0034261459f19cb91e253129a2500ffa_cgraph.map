@@ -1,0 +1,45 @@
+<map id="detail::parser::get_token" name="detail::parser::get_token">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,207,128,247"/>
+<area shape="rect" id="Node000002" href="$classdetail_1_1lexer.html#a6497d12a0c35b355b3e22da69d6819f9" title=" " alt="" coords="176,214,301,239"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,224,162,224,162,229,128,229"/>
+<area shape="rect" id="Node000003" href="$classdetail_1_1lexer.html#a7182c4e7a87e32686cc06be2c31cbc5f" title="scan a comment" alt="" coords="363,235,489,275"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="302,233,350,241,349,246,301,239"/>
+<area shape="rect" id="Node000006" href="$classdetail_1_1lexer.html#abefd991e3a77297b30698495531f01df" title=" " alt="" coords="553,29,678,69"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="245,213,283,156,313,123,348,96,395,75,444,61,494,52,539,47,539,53,494,57,446,66,396,80,351,101,316,127,287,159,249,215"/>
+<area shape="rect" id="Node000007" href="$classdetail_1_1lexer.html#aab65133db39717a496764cb97fcf3f46" title="scan a number literal" alt="" coords="363,544,489,584"/>
+<area shape="poly" id="edge8_Node000002_Node000007" title=" " alt="" coords="249,238,352,429,409,531,404,533,347,432,244,241"/>
+<area shape="rect" id="Node000011" href="$classdetail_1_1lexer.html#a13c79af5cade626e08f321ead26b83f9" title="scan a string literal" alt="" coords="363,379,489,419"/>
+<area shape="poly" id="edge15_Node000002_Node000011" title=" " alt="" coords="256,238,394,367,391,371,252,242"/>
+<area shape="rect" id="Node000014" href="$classdetail_1_1lexer.html#a04ae0c7807a761f4162ff42290be5490" title="skip the UTF&#45;8 byte order mark" alt="" coords="349,185,503,210"/>
+<area shape="poly" id="edge24_Node000002_Node000014" title=" " alt="" coords="301,214,335,209,336,214,302,220"/>
+<area shape="rect" id="Node000015" href="$classdetail_1_1lexer.html#a230468eb9130a7173e0636fc1fc5606b" title=" " alt="" coords="365,111,487,151"/>
+<area shape="poly" id="edge27_Node000002_Node000015" title=" " alt="" coords="263,212,373,155,375,159,266,216"/>
+<area shape="rect" id="Node000004" href="$classdetail_1_1lexer.html#a558196cb9fc24015d009969c9df8707b" title=" " alt="" coords="730,246,845,271"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="489,240,550,232,615,228,680,232,727,240,726,245,680,237,615,233,551,237,490,245"/>
+<area shape="rect" id="Node000005" href="$classdetail_1_1lexer.html#af15c2d2e743728d99bb6d749a03e5555" title="unget current character (read it again on next get)" alt="" coords="551,246,680,271"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="489,253,537,254,537,260,489,259"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="658,67,682,86,713,123,740,162,777,232,772,234,735,165,709,126,678,90,655,72"/>
+<area shape="poly" id="edge7_Node000006_Node000006" title=" " alt="" coords="583,30,581,20,586,11,598,5,615,3,636,6,647,13,644,17,634,11,615,8,599,10,590,15,586,21,588,28"/>
+<area shape="poly" id="edge10_Node000007_Node000004" title=" " alt="" coords="489,580,535,588,584,590,634,583,657,574,678,562,688,549,700,522,728,444,776,284,781,286,733,445,705,524,693,551,682,566,659,579,635,588,585,595,534,593,488,585"/>
+<area shape="poly" id="edge14_Node000007_Node000005" title=" " alt="" coords="437,543,500,429,523,381,548,333,591,280,595,283,553,336,528,383,505,432,441,545"/>
+<area shape="rect" id="Node000008" href="$classdetail_1_1lexer.html#ad59cacf0fdfe48d78b218e49da85797b" title="add a character to token_buffer" alt="" coords="728,475,847,501"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="467,582,512,600,566,614,624,618,652,615,679,606,709,587,734,562,771,511,775,515,738,566,712,591,681,610,653,620,624,624,565,620,510,605,465,587"/>
+<area shape="rect" id="Node000009" href="$classdetail_1_1lexer.html#a049f7268496ebdbb16573a5ef1bc96b7" title="reset token_buffer; current character is beginning of token" alt="" coords="552,526,679,551"/>
+<area shape="poly" id="edge11_Node000007_Node000009" title=" " alt="" coords="489,553,538,546,539,552,489,558"/>
+<area shape="rect" id="Node000010" href="$classdetail_1_1lexer.html#a56bab6981f9c24f2195b192cdafbce11" title=" " alt="" coords="552,702,679,727"/>
+<area shape="poly" id="edge12_Node000007_Node000010" title=" " alt="" coords="454,582,589,691,586,695,450,586"/>
+<area shape="poly" id="edge13_Node000010_Node000010" title=" " alt="" coords="587,703,581,694,584,684,596,678,615,675,639,679,649,687,645,691,636,684,615,681,597,683,588,687,586,693,591,700"/>
+<area shape="poly" id="edge17_Node000011_Node000004" title=" " alt="" coords="461,376,550,332,641,298,725,273,727,278,643,304,552,337,463,381"/>
+<area shape="poly" id="edge16_Node000011_Node000008" title=" " alt="" coords="460,417,502,440,551,460,635,477,714,484,714,490,634,483,550,465,500,445,457,421"/>
+<area shape="poly" id="edge23_Node000011_Node000009" title=" " alt="" coords="449,417,494,459,552,504,574,517,571,522,549,509,491,463,445,421"/>
+<area shape="rect" id="Node000012" href="$classdetail_1_1lexer.html#a10530239775d94248e99f235a3d144b3" title="get codepoint from 4 hex characters following \u" alt="" coords="558,347,673,387"/>
+<area shape="poly" id="edge18_Node000011_Node000012" title=" " alt="" coords="489,385,543,376,544,381,489,391"/>
+<area shape="rect" id="Node000013" href="$classdetail_1_1lexer.html#a505c0c6842a668fc4e9f07dca49b91e9" title="check if the next byte(s) are inside a given range" alt="" coords="554,411,677,451"/>
+<area shape="poly" id="edge20_Node000011_Node000013" title=" " alt="" coords="489,407,541,415,540,421,489,412"/>
+<area shape="poly" id="edge19_Node000012_Node000004" title=" " alt="" coords="649,344,679,326,754,277,757,281,681,330,652,349"/>
+<area shape="poly" id="edge22_Node000013_Node000004" title=" " alt="" coords="662,408,678,397,707,369,732,338,770,282,774,285,737,341,711,373,682,401,665,412"/>
+<area shape="poly" id="edge21_Node000013_Node000008" title=" " alt="" coords="677,448,736,468,734,473,675,453"/>
+<area shape="poly" id="edge25_Node000014_Node000004" title=" " alt="" coords="503,193,589,197,681,211,718,223,752,237,749,242,716,228,679,216,588,202,503,198"/>
+<area shape="poly" id="edge26_Node000014_Node000005" title=" " alt="" coords="467,208,563,239,562,244,465,213"/>
+<area shape="poly" id="edge28_Node000015_Node000004" title=" " alt="" coords="488,134,580,151,632,165,681,183,726,208,763,235,760,240,723,212,679,188,630,170,579,156,487,140"/>
+</map>

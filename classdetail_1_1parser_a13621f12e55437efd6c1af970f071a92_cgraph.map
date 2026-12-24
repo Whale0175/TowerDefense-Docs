@@ -1,0 +1,14 @@
+<map id="detail::parser::exception_message" name="detail::parser::exception_message">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,89,167,129"/>
+<area shape="rect" id="Node000002" href="$namespacedetail.html#a266fb3d4bf633ad6c506434cc91164da" title=" " alt="" coords="231,67,331,92"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="166,94,217,86,218,91,167,99"/>
+<area shape="rect" id="Node000005" href="$classdetail_1_1lexer__base.html#aadef66e89ad828e5f69479c85887fa6d" title="return name of values of type token_type (only used for errors)" alt="" coords="215,117,348,157"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="167,118,201,123,200,128,166,123"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="251,68,244,58,248,49,260,42,281,40,307,44,317,52,314,56,305,48,281,45,262,47,252,52,250,58,255,65"/>
+<area shape="rect" id="Node000003" href="$namespacedetail.html#a89f967b745cf8df11ba9d59f93d97753" title=" " alt="" coords="403,29,531,55"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="331,67,390,55,391,60,332,72"/>
+<area shape="rect" id="Node000004" href="$namespacedetail.html#ac185140ed8c8fcc07a302a890b714b0d" title=" " alt="" coords="396,103,539,128"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="332,86,388,97,387,103,331,92"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="437,31,430,21,434,11,446,5,467,3,493,6,503,15,500,19,491,11,467,8,448,10,438,15,436,20,441,28"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="437,104,430,94,434,85,446,78,467,76,493,80,503,88,500,92,491,84,467,81,448,83,438,88,436,94,441,101"/>
+</map>

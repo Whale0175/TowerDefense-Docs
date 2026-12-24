@@ -1,0 +1,7 @@
+<map id="detail::escape" name="detail::escape">
+<area shape="rect" id="Node000001" title="string escaping as described in RFC 6901 (Sect. 4)" alt="" coords="5,29,108,55"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="27,31,21,21,24,11,36,5,57,3,81,6,92,15,88,19,79,11,57,8,38,10,28,15,26,20,31,28"/>
+<area shape="rect" id="Node000002" href="$namespacedetail.html#a6fd295e53b1dd4f46e235e6afee26d5e" title="replace all occurrences of a substring by another string" alt="" coords="156,29,319,55"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="108,39,142,39,142,45,108,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="208,31,201,21,205,11,217,5,237,3,262,6,272,15,269,19,260,11,237,8,218,10,209,15,207,20,212,28"/>
+</map>

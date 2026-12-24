@@ -1,0 +1,15 @@
+<map id="detail::exception" name="detail::exception">
+<area shape="rect" id="Node000001" title="general exception of the basic_json class" alt="" coords="157,104,275,129"/>
+<area shape="rect" id="Node000003" href="$classdetail_1_1invalid__iterator.html" title="exception indicating errors with iterators" alt="" coords="323,5,465,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="242,93,278,66,321,40,348,28,350,33,324,44,281,70,245,97"/>
+<area shape="rect" id="Node000004" href="$classdetail_1_1other__error.html" title="exception indicating other library errors" alt="" coords="333,55,455,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="275,98,346,78,348,83,276,103"/>
+<area shape="rect" id="Node000005" href="$classdetail_1_1out__of__range.html" title="exception indicating access out of the defined range" alt="" coords="327,104,461,129"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="288,114,327,114,327,119,288,119"/>
+<area shape="rect" id="Node000006" href="$classdetail_1_1parse__error.html" title="exception indicating a parse error" alt="" coords="331,153,457,179"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="276,131,348,151,346,156,275,136"/>
+<area shape="rect" id="Node000007" href="$classdetail_1_1type__error.html" title="exception indicating executing a member function with a wrong type" alt="" coords="335,203,453,228"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="245,136,281,163,324,189,350,200,348,205,321,194,278,168,242,141"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,104,109,129"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,114,157,114,157,119,123,119"/>
+</map>

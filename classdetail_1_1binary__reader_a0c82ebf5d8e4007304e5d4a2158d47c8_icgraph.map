@@ -1,0 +1,14 @@
+<map id="detail::binary_reader::parse_bson_array" name="detail::binary_reader::parse_bson_array">
+<area shape="rect" id="Node000001" title="Reads an array from the BSON input and passes it to the SAX&#45;parser." alt="" coords="808,31,947,71"/>
+<area shape="rect" id="Node000002" href="$classdetail_1_1binary__reader.html#a510e89bbd4e8940bc726f5840c318221" title="Read a BSON document element of the given element_type." alt="" coords="609,55,760,110"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="795,67,760,73,760,68,794,62"/>
+<area shape="rect" id="Node000003" href="$classdetail_1_1binary__reader.html#a29ecec318fab8ccfa64b0e75536a40e4" title="Read a BSON element list (as specified in the BSON&#45;spec)." alt="" coords="387,5,561,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="595,61,547,48,549,43,596,56"/>
+<area shape="poly" id="edge3_Node000003_Node000001" title=" " alt="" coords="576,29,808,44,807,49,575,34"/>
+<area shape="rect" id="Node000004" href="$classdetail_1_1binary__reader.html#a66514e22cb51ce5030b77376c1f701ec" title="Reads in a BSON&#45;object and passes it to the SAX&#45;parser." alt="" coords="192,35,339,75"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="373,42,339,47,338,42,373,37"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="353,58,610,75,609,80,352,63"/>
+<area shape="rect" id="Node000005" href="$classdetail_1_1binary__reader.html#a8e1b5452ae426e1d7b48761859e7f52d" title=" " alt="" coords="5,35,144,75"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="178,57,145,57,145,52,178,52"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="106,23,95,16,75,13,57,15,46,20,42,26,44,34,39,35,37,25,42,16,55,10,75,8,97,11,109,18"/>
+</map>

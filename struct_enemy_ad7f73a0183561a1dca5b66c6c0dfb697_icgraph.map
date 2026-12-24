@@ -1,0 +1,12 @@
+<map id="Enemy::takeDamage" name="Enemy::takeDamage">
+<area shape="rect" id="Node000001" title=" " alt="" coords="381,55,525,80"/>
+<area shape="rect" id="Node000002" href="$struct_enemy.html#a442eb9561428db88520344f5b58d9d04" title=" " alt="" coords="156,5,333,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="385,54,299,33,300,28,386,49"/>
+<area shape="rect" id="Node000004" href="$struct_enemy.html#a06643148a50d3c8534fa039931a3fb80" title=" " alt="" coords="169,55,321,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="368,70,321,70,321,65,368,65"/>
+<area shape="rect" id="Node000005" href="$struct_enemy.html#a7b3e6c6c0aae12391ef7355673cbee5a" title=" " alt="" coords="189,104,300,129"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="386,86,300,107,299,101,385,81"/>
+<area shape="rect" id="Node000003" href="$class_tower.html#afef3c170d2b44721878f8cbbbeba591f" title=" " alt="" coords="5,31,108,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="143,34,108,39,108,34,142,29"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="155,59,108,52,108,47,155,53"/>
+</map>

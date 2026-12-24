@@ -1,0 +1,13 @@
+<map id="detail::binary_writer::write_bson_object_entry" name="detail::binary_writer::write_bson_object_entry">
+<area shape="rect" id="Node000001" title="Writes a BSON element with key name and object value." alt="" coords="564,37,735,77"/>
+<area shape="rect" id="Node000002" href="$classdetail_1_1binary__writer.html#a882debd723dd172f42e0690f84d4b94f" title="Serializes the JSON value j to BSON and associates it with the key name." alt="" coords="371,8,516,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="550,46,516,41,517,36,551,41"/>
+<area shape="rect" id="Node000003" href="$classdetail_1_1binary__writer.html#a3da500027916d93a83e7922006ddc331" title="Writes a BSON element with key name and array value." alt="" coords="188,5,323,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="357,38,323,38,323,32,357,33"/>
+<area shape="rect" id="Node000004" href="$classdetail_1_1binary__writer.html#a93441bda8d804f4e93742f3cf3868da4" title=" " alt="" coords="188,69,323,109"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="369,55,318,72,317,67,368,50"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="336,15,370,16,370,21,336,20"/>
+<area shape="poly" id="edge6_Node000004_Node000001" title=" " alt="" coords="336,80,563,62,564,67,337,85"/>
+<area shape="rect" id="Node000005" href="$classdetail_1_1binary__writer.html#a1aae361b7492825979cbb80245b9c0d6" title=" " alt="" coords="5,69,140,109"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="174,92,141,92,141,87,174,87"/>
+</map>

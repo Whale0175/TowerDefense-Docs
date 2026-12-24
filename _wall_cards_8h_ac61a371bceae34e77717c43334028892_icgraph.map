@@ -1,0 +1,13 @@
+<map id="getWallDrawCost" name="getWallDrawCost">
+<area shape="rect" id="Node000001" title=" " alt="" coords="433,31,556,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="527,20,518,12,495,9,475,11,465,16,463,22,468,29,464,32,458,22,461,13,474,6,495,4,520,8,531,16"/>
+<area shape="rect" id="Node000002" href="$class_game.html#a79f698dda206dd7a9bed28b3f88bdc38" title=" " alt="" coords="235,5,385,31"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="419,36,386,31,386,26,420,30"/>
+<area shape="rect" id="Node000005" href="$class_game.html#a15ddd769261d923827a3cdf41499c843" title=" " alt="" coords="259,55,361,80"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="420,56,361,63,361,58,419,50"/>
+<area shape="rect" id="Node000003" href="$class_game.html#a1ab78f5ed0d5ea879157357cf2fb2afa" title=" " alt="" coords="104,31,187,56"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="221,34,187,40,187,34,220,29"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,31,56,56"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="90,46,56,46,56,41,90,41"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="245,61,187,52,188,47,246,55"/>
+</map>

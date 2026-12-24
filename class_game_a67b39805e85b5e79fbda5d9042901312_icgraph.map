@@ -1,0 +1,16 @@
+<map id="Game::getInspectedTower" name="Game::getInspectedTower">
+<area shape="rect" id="Node000001" title=" " alt="" coords="692,29,865,55"/>
+<area shape="rect" id="Node000002" href="$class_game.html#ac74caf95c0ec475ad821e8a75b988d8c" title=" " alt="" coords="433,29,644,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="678,45,644,45,644,39,678,39"/>
+<area shape="rect" id="Node000003" href="$class_game.html#a79f698dda206dd7a9bed28b3f88bdc38" title=" " alt="" coords="235,5,385,31"/>
+<area shape="poly" id="edge7_Node000001_Node000003" title=" " alt="" coords="709,29,644,19,585,16,539,16,433,19,386,20,386,14,433,14,539,11,585,10,644,14,710,24"/>
+<area shape="rect" id="Node000006" href="$class_game.html#a15ddd769261d923827a3cdf41499c843" title=" " alt="" coords="259,55,361,80"/>
+<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="710,60,644,70,567,75,489,76,361,73,361,68,489,71,567,70,644,65,709,55"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="419,32,385,29,386,23,420,27"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="420,58,362,64,361,59,419,53"/>
+<area shape="rect" id="Node000004" href="$class_game.html#a1ab78f5ed0d5ea879157357cf2fb2afa" title=" " alt="" coords="104,31,187,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="221,34,187,40,187,34,220,29"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,31,56,56"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="90,46,56,46,56,41,90,41"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="245,61,187,52,188,47,246,55"/>
+</map>

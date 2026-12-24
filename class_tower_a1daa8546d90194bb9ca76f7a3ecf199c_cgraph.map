@@ -1,0 +1,6 @@
+<map id="Tower::getHeight" name="Tower::getHeight">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,124,55"/>
+<area shape="rect" id="Node000002" href="$_tower_data_8h.html#a4da02c8fb7d665ca0c7271063606163d" title=" " alt="" coords="172,29,335,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,39,158,39,158,45,124,45"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="222,31,216,21,219,11,232,5,253,3,279,6,290,15,286,19,277,11,253,8,234,10,223,15,221,20,227,28"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="MapRenderer::draw" name="MapRenderer::draw">
+<area shape="rect" id="Node000001" title=" " alt="" coords="384,5,519,31"/>
+<area shape="rect" id="Node000002" href="$class_game.html#a15ddd769261d923827a3cdf41499c843" title=" " alt="" coords="235,5,336,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="370,21,336,21,336,15,370,15"/>
+<area shape="rect" id="Node000003" href="$class_game.html#a1ab78f5ed0d5ea879157357cf2fb2afa" title=" " alt="" coords="104,5,187,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="221,21,187,21,187,15,221,15"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,56,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="90,21,56,21,56,15,90,15"/>
+</map>

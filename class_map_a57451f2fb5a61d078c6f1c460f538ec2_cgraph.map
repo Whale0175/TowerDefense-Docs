@@ -1,0 +1,5 @@
+<map id="Map::removeTower" name="Map::removeTower">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,136,31"/>
+<area shape="rect" id="Node000002" href="$class_map.html#aef59e416f1712b1acc5f49a32c0cbcc2" title=" " alt="" coords="184,5,283,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="136,15,170,15,170,21,136,21"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="Enemy::takeDamage" name="Enemy::takeDamage">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,149,31"/>
+<area shape="rect" id="Node000002" href="$struct_enemy.html#a2801f42818600b19a7381dd2d1635af8" title=" " alt="" coords="197,5,305,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="149,15,184,15,184,21,149,21"/>
+</map>

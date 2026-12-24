@@ -1,0 +1,25 @@
+var struct_tower_definition =
+[
+    [ "attackInterval", "struct_tower_definition.html#adb3e6c19b4243db137b1f9e1c1bf7dfd", null ],
+    [ "attackShape", "struct_tower_definition.html#a72b4d4ba2aac598bafc459b53dec3618", null ],
+    [ "boosts", "struct_tower_definition.html#a7b5c542003da3220f8578e5f3d7bd3a7", null ],
+    [ "burnChance", "struct_tower_definition.html#a7cef04f6e685cab0690f688a9841d775", null ],
+    [ "burnDuration", "struct_tower_definition.html#af6c86a27571365c228d4e70e7144428b", null ],
+    [ "coldMaxStacks", "struct_tower_definition.html#a53dd598bae4296e4bce2bf416edb3aba", null ],
+    [ "coldSlowPerStack", "struct_tower_definition.html#ab96e97658ac99620181ee9902163762b", null ],
+    [ "coldStackDuration", "struct_tower_definition.html#abe43a8643185dfebe2948ee38e6e5c17", null ],
+    [ "cost", "struct_tower_definition.html#ae0668c4d7de0bbdcffc19fd4e307916c", null ],
+    [ "damage", "struct_tower_definition.html#ac2a8385e2b0aeade396b89b748e73d83", null ],
+    [ "element", "struct_tower_definition.html#adbecb4ab9530427811c8eb8d0756de03", null ],
+    [ "facing", "struct_tower_definition.html#a5229506c914512a6d5e580fc9306837d", null ],
+    [ "height", "struct_tower_definition.html#af4ca19b2aa4da5c58b48a75e97e0eb16", null ],
+    [ "id", "struct_tower_definition.html#ab395644e2022d939ac0cf8f13ac9c43e", null ],
+    [ "lightningEnergyPerHit", "struct_tower_definition.html#a9bb547a581c30b699283249aebfdfe38", null ],
+    [ "lightningEnergyThreshold", "struct_tower_definition.html#aae876fc5caf9e88683b428f7a95c5f16", null ],
+    [ "name", "struct_tower_definition.html#a37adcec655cc39d0829bd3fa0de2e912", null ],
+    [ "poisonDamage", "struct_tower_definition.html#a570c84d45070127725b7b66559df8361", null ],
+    [ "poisonDamagePerSecond", "struct_tower_definition.html#a56e9e32c0aa620689ceac1e1ace395c5", null ],
+    [ "range", "struct_tower_definition.html#a35b31cdc23b87580ebf25247b80d8249", null ],
+    [ "stunDuration", "struct_tower_definition.html#a2371b9b89b1134c9d3a1e074724c3c63", null ],
+    [ "width", "struct_tower_definition.html#aa055c2dd3098afe2ceb6bec7f4c265d9", null ]
+];

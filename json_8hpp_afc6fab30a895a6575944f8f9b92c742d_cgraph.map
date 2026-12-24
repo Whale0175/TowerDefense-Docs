@@ -1,0 +1,19 @@
+<map id="flatten" name="flatten">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,140,63,165"/>
+<area shape="poly" id="edge11_Node000001_Node000001" title=" " alt="" coords="12,141,7,132,10,122,19,116,34,113,52,117,60,125,56,129,49,121,34,119,21,121,14,125,13,131,17,139"/>
+<area shape="rect" id="Node000002" href="$namespacedetail.html#a266fb3d4bf633ad6c506434cc91164da" title=" " alt="" coords="112,103,212,128"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="62,142,104,129,105,135,64,147"/>
+<area shape="rect" id="Node000005" href="$namespacedetail.html#af2a9ce4740e0b45d33129e2c8e53a0a8" title="string escaping as described in RFC 6901 (Sect. 4)" alt="" coords="111,176,213,201"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="64,158,104,170,102,175,62,163"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="140,104,135,94,138,85,147,78,162,76,180,79,188,88,184,91,177,84,162,81,149,83,142,88,141,94,145,101"/>
+<area shape="rect" id="Node000003" href="$namespacedetail.html#a89f967b745cf8df11ba9d59f93d97753" title=" " alt="" coords="279,29,407,55"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="185,100,260,64,280,56,282,61,262,68,187,105"/>
+<area shape="rect" id="Node000004" href="$namespacedetail.html#ac185140ed8c8fcc07a302a890b714b0d" title=" " alt="" coords="271,103,414,128"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="212,113,258,113,258,118,212,118"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="313,31,307,21,310,11,322,5,343,3,367,6,378,15,374,19,365,11,343,8,324,10,314,15,312,20,317,28"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="313,104,307,94,310,85,322,78,343,76,367,80,378,88,374,92,365,84,343,81,324,83,314,88,312,94,317,101"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="140,177,135,168,138,158,147,152,162,149,180,153,188,161,184,165,177,157,162,155,149,157,142,161,141,167,145,175"/>
+<area shape="rect" id="Node000006" href="$namespacedetail.html#a6fd295e53b1dd4f46e235e6afee26d5e" title="replace all occurrences of a substring by another string" alt="" coords="261,176,424,201"/>
+<area shape="poly" id="edge9_Node000005_Node000006" title=" " alt="" coords="213,186,248,186,248,191,213,191"/>
+<area shape="poly" id="edge10_Node000006_Node000006" title=" " alt="" coords="313,177,307,168,310,158,322,152,343,149,367,153,378,162,374,166,365,158,343,155,324,157,314,161,312,167,317,174"/>
+</map>

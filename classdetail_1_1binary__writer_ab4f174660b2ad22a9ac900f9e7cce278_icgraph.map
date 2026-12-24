@@ -1,0 +1,9 @@
+<map id="detail::binary_writer::ubjson_prefix" name="detail::binary_writer::ubjson_prefix">
+<area shape="rect" id="Node000001" title="determine the type prefix of container values" alt="" coords="385,29,520,69"/>
+<area shape="rect" id="Node000002" href="$classdetail_1_1binary__writer.html#a377616a7e3ca05a134a4cbbed79e3db8" title=" " alt="" coords="203,29,337,69"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="372,52,338,52,338,47,372,47"/>
+<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="300,17,290,11,270,8,253,10,243,15,239,21,241,28,236,30,234,20,239,11,251,5,270,3,291,6,303,13"/>
+<area shape="rect" id="Node000003" href="$classdetail_1_1binary__writer.html#acc812709459a57148af6f5a584aae491" title=" " alt="" coords="5,29,155,69"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="189,61,155,61,155,55,189,56"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="168,38,203,38,203,43,168,43"/>
+</map>

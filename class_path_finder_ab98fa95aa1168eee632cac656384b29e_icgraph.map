@@ -1,0 +1,5 @@
+<map id="PathFinder::getDistanceToTarget" name="PathFinder::getDistanceToTarget">
+<area shape="rect" id="Node000001" title=" " alt="" coords="281,5,457,45"/>
+<area shape="rect" id="Node000002" href="$struct_enemy.html#a25d96970e465d3beb0afdb5cd4d1b9a4" title=" " alt="" coords="5,13,233,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="268,28,233,28,233,23,268,23"/>
+</map>

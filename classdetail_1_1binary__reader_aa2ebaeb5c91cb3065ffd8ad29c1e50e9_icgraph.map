@@ -1,0 +1,14 @@
+<map id="detail::binary_reader::get_msgpack_binary" name="detail::binary_reader::get_msgpack_binary">
+<area shape="rect" id="Node000001" title="reads a MessagePack byte array" alt="" coords="423,69,573,109"/>
+<area shape="rect" id="Node000002" href="$classdetail_1_1binary__reader.html#a7f39303c88f4c4c210653ecf69b011d8" title=" " alt="" coords="204,69,375,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="409,92,375,92,375,87,409,87"/>
+<area shape="rect" id="Node000003" href="$classdetail_1_1binary__reader.html#a975b19d6df6ec36e98a893bde5c48a08" title=" " alt="" coords="9,5,153,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="190,71,122,48,124,43,191,65"/>
+<area shape="rect" id="Node000004" href="$classdetail_1_1binary__reader.html#a56e6f4b666a07df7687d43fc470a781d" title=" " alt="" coords="5,69,156,109"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="190,101,156,101,156,95,190,96"/>
+<area shape="rect" id="Node000005" href="$classdetail_1_1binary__reader.html#a8e1b5452ae426e1d7b48761859e7f52d" title=" " alt="" coords="11,157,150,197"/>
+<area shape="poly" id="edge6_Node000002_Node000005" title=" " alt="" coords="229,117,130,160,128,155,227,112"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="167,40,248,67,246,72,165,45"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="170,78,204,78,204,83,170,83"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="116,146,103,139,81,136,61,138,49,143,44,149,47,156,42,158,39,148,45,138,59,133,81,131,105,134,118,141"/>
+</map>

@@ -1,0 +1,10 @@
+<map id="Enemy::applyMagicPoison" name="Enemy::applyMagicPoison">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,56,183,81"/>
+<area shape="rect" id="Node000002" href="$struct_enemy.html#a31db4c8e696f973d14e7f43ef8f7cef5" title=" " alt="" coords="237,5,369,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,53,236,31,237,37,148,58"/>
+<area shape="rect" id="Node000003" href="$struct_enemy.html#a2801f42818600b19a7381dd2d1635af8" title=" " alt="" coords="423,81,531,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="183,72,409,87,409,92,183,77"/>
+<area shape="rect" id="Node000004" href="$struct_enemy.html#ad7f73a0183561a1dca5b66c6c0dfb697" title=" " alt="" coords="231,107,375,132"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="148,79,237,101,236,106,147,84"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="374,106,409,101,410,106,375,112"/>
+</map>

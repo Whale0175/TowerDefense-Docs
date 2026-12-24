@@ -1,0 +1,16 @@
+<map id="detail::binary_reader::parse_ubjson_internal" name="detail::binary_reader::parse_ubjson_internal">
+<area shape="rect" id="Node000001" title=" " alt="" coords="565,84,721,124"/>
+<area shape="rect" id="Node000002" href="$classdetail_1_1binary__reader.html#a87e4355139f3a972aa456a3ed465606e" title=" " alt="" coords="379,40,517,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="552,87,517,79,518,74,553,81"/>
+<area shape="rect" id="Node000004" href="$classdetail_1_1binary__reader.html#ad579eccbac92a913ebe15a4341c4daad" title=" " alt="" coords="5,40,144,80"/>
+<area shape="poly" id="edge7_Node000001_Node000004" title=" " alt="" coords="606,78,565,52,517,31,428,12,356,9,284,17,192,31,137,43,136,38,192,26,283,12,356,4,428,7,518,26,567,47,609,74"/>
+<area shape="rect" id="Node000005" href="$classdetail_1_1binary__reader.html#a8e1b5452ae426e1d7b48761859e7f52d" title=" " alt="" coords="379,128,517,168"/>
+<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="553,128,518,135,517,130,552,122"/>
+<area shape="rect" id="Node000003" href="$classdetail_1_1binary__reader.html#a45cdf02020f3bc5c27fada582f37516c" title=" " alt="" coords="192,40,331,80"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="365,72,331,72,331,67,365,67"/>
+<area shape="poly" id="edge6_Node000003_Node000001" title=" " alt="" coords="284,90,324,139,350,161,380,178,416,190,447,193,478,188,517,178,545,167,572,153,617,122,620,127,575,158,547,172,518,183,479,194,447,198,415,196,378,183,347,165,320,142,280,94"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="345,49,378,49,378,54,345,54"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="178,72,145,72,145,67,178,67"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="158,49,192,49,191,54,158,54"/>
+<area shape="poly" id="edge9_Node000005_Node000005" title=" " alt="" coords="479,117,468,110,448,107,430,109,420,114,416,120,418,128,413,129,411,119,416,110,429,104,448,102,470,105,482,112"/>
+</map>

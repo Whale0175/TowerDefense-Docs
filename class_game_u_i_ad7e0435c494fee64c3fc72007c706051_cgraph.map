@@ -1,0 +1,15 @@
+<map id="GameUI::draw" name="GameUI::draw">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,140,109,165"/>
+<area shape="rect" id="Node000002" href="$_element_palette_8h.html#aff2659bb4da62a1d31ee1714db07e415" title=" " alt="" coords="165,29,284,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="68,138,105,102,156,64,167,58,170,62,159,68,109,106,72,142"/>
+<area shape="rect" id="Node000003" href="$_wall_cards_8h.html#a5cfa59b3b2ef5e61159f783bfddc876c" title=" " alt="" coords="159,103,291,128"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="109,139,154,128,155,134,110,144"/>
+<area shape="rect" id="Node000004" href="$_wall_palette_8h.html#a0d9ae1edc4135f2b954dc961dc3b1f47" title=" " alt="" coords="158,176,291,201"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="110,161,152,170,151,176,109,166"/>
+<area shape="rect" id="Node000005" href="$_wall_cards_8h.html#a1bdd4079f4aba6ecbdf4f9465f291c9a" title=" " alt="" coords="157,249,292,275"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="80,163,194,239,191,244,77,168"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="197,31,191,21,194,11,206,5,225,3,247,6,257,15,254,19,245,11,225,8,207,10,198,15,196,20,201,28"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="197,104,191,94,194,85,206,78,225,76,247,79,257,88,254,92,245,84,225,81,207,83,198,88,196,94,201,101"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="197,177,191,168,194,158,206,152,225,149,247,153,257,161,254,165,245,158,225,155,207,157,198,161,196,167,201,174"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="197,251,191,241,194,231,206,225,225,223,247,226,257,235,254,239,245,231,225,228,207,230,198,235,196,240,201,248"/>
+</map>

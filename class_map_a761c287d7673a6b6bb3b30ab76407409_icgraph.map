@@ -1,0 +1,20 @@
+<map id="Map::getBoost" name="Map::getBoost">
+<area shape="rect" id="Node000001" title=" " alt="" coords="800,56,907,81"/>
+<area shape="rect" id="Node000002" href="$class_map_renderer.html#aebdb639a696a51a6352d59c9ed03dcbd" title=" " alt="" coords="611,5,745,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="794,55,722,33,724,28,796,49"/>
+<area shape="rect" id="Node000003" href="$class_game.html#a15ddd769261d923827a3cdf41499c843" title=" " alt="" coords="444,31,545,56"/>
+<area shape="poly" id="edge10_Node000001_Node000003" title=" " alt="" coords="786,67,545,50,546,44,787,61"/>
+<area shape="rect" id="Node000006" href="$class_map.html#af9d68ac82c8cd864e9f08549aac8f600" title=" " alt="" coords="604,107,752,132"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="796,88,724,109,722,104,794,83"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="598,32,546,39,545,34,597,27"/>
+<area shape="rect" id="Node000004" href="$class_game.html#a1ab78f5ed0d5ea879157357cf2fb2afa" title=" " alt="" coords="104,56,187,81"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="430,51,187,68,187,63,430,45"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,56,56,81"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="90,71,56,71,56,66,90,66"/>
+<area shape="rect" id="Node000007" href="$class_game.html#a3d6b735bb80e9333d377ebd0fcea32ab" title=" " alt="" coords="433,80,556,105"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="590,109,556,104,557,99,591,104"/>
+<area shape="rect" id="Node000008" href="$class_game.html#a79f698dda206dd7a9bed28b3f88bdc38" title=" " alt="" coords="235,81,385,107"/>
+<area shape="poly" id="edge9_Node000006_Node000008" title=" " alt="" coords="590,125,514,125,433,121,364,109,365,104,434,115,514,120,590,120"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="420,96,386,96,386,91,420,91"/>
+<area shape="poly" id="edge8_Node000008_Node000004" title=" " alt="" coords="220,83,187,78,187,72,221,78"/>
+</map>

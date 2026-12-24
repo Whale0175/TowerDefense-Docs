@@ -1,0 +1,6 @@
+<map id="loadTowerDefinition" name="loadTowerDefinition">
+<area shape="rect" id="Node000001" title=" " alt="" coords="236,29,369,55"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="339,20,329,11,303,8,281,10,269,15,267,20,273,28,269,31,262,21,265,11,279,5,303,3,331,6,343,15"/>
+<area shape="rect" id="Node000002" href="$class_game.html#a44fc3ed3b9de76295cd286aa07031b8d" title=" " alt="" coords="5,29,188,55"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="222,45,188,45,188,39,222,39"/>
+</map>

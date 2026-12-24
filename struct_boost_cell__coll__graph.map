@@ -1,0 +1,7 @@
+<map id="BoostCell" name="BoostCell">
+<area shape="rect" id="Node000001" title=" " alt="" coords="55,101,133,127"/>
+<area shape="rect" id="Node000002" href="$struct_grid_point.html" title=" " alt="" coords="5,5,81,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="51,43,64,76,83,100,79,103,60,79,46,45"/>
+<area shape="rect" id="Node000003" href="$struct_cell_boost.html" title=" " alt="" coords="105,5,184,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="136,44,118,79,104,102,99,100,113,76,131,42"/>
+</map>

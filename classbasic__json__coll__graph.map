@@ -1,0 +1,9 @@
+<map id="basic_json&lt; ObjectType, ArrayType, StringType, BooleanType, NumberIntegerType, NumberUnsignedType, NumberFloatType, AllocatorType, JSONSerializer, BinaryType, CustomBaseClass &gt;" name="basic_json&lt; ObjectType, ArrayType, StringType, BooleanType, NumberIntegerType, NumberUnsignedType, NumberFloatType, AllocatorType, JSONSerializer, BinaryType, CustomBaseClass &gt;">
+<area shape="rect" id="Node000001" title="namespace for Niels Lohmann" alt="" coords="692,112,971,210"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,155,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,83,161,64,203,49,333,18,387,9,437,4,488,4,541,10,601,23,669,43,700,55,729,72,780,110,777,114,726,76,697,60,667,48,599,28,540,15,488,9,438,9,387,14,334,24,205,54,163,69,125,88"/>
+<area shape="rect" id="Node000003" href="$classbasic__json.html" title="namespace for Niels Lohmann" alt="" coords="204,290,483,389"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="116,140,287,288,283,292,113,144"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="495,301,581,276,667,245,745,208,747,213,669,250,583,281,497,306"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="316,276,327,267,343,264,357,266,367,271,376,289,371,292,363,275,355,271,343,269,329,272,319,280"/>
+</map>

@@ -1,0 +1,16 @@
+<map id="D:/main/Code/Project Game/TowerDefense_sfml/TowerDefense/include/ElementPalette.h" name="D:/main/Code/Project Game/TowerDefense_sfml/TowerDefense/include/ElementPalette.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="289,5,545,60"/>
+<area shape="rect" id="Node000002" href="$_enemy_renderer_8h.html" title=" " alt="" coords="5,108,265,163"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="331,67,210,110,208,105,330,62"/>
+<area shape="rect" id="Node000006" href="$_tower_renderer_8h.html" title=" " alt="" coords="290,108,543,163"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="419,74,419,108,414,108,414,74"/>
+<area shape="rect" id="Node000007" href="$_game_u_i_8cpp.html" title=" " alt="" coords="567,108,773,163"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="496,62,605,105,603,110,494,67"/>
+<area shape="rect" id="Node000003" href="$_game_8h.html" title=" " alt="" coords="174,211,377,265"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="184,168,240,208,237,213,181,173"/>
+<area shape="rect" id="Node000004" href="$_game_8cpp.html" title=" " alt="" coords="72,313,265,368"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="239,277,198,315,195,311,236,273"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html" title=" " alt="" coords="290,313,477,368"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="316,273,357,311,353,315,312,277"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="370,173,314,213,311,208,367,168"/>
+</map>

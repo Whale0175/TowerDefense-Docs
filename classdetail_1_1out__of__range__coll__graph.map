@@ -1,0 +1,7 @@
+<map id="detail::out_of_range" name="detail::out_of_range">
+<area shape="rect" id="Node000001" title="exception indicating access out of the defined range" alt="" coords="5,152,140,177"/>
+<area shape="rect" id="Node000002" href="$classdetail_1_1exception.html" title="general exception of the basic_json class" alt="" coords="14,79,131,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,118,75,152,70,152,70,118"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="21,5,125,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="75,44,75,79,70,79,70,44"/>
+</map>

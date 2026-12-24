@@ -1,0 +1,7 @@
+<map id="MapViewport::fit" name="MapViewport::fit">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,120,56"/>
+<area shape="rect" id="Node000002" href="$struct_map_viewport.html#a4fd4c1c19ffddb8eb0dcd9cbd4800145" title=" " alt="" coords="168,5,364,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,34,154,29,155,35,121,39"/>
+<area shape="rect" id="Node000003" href="$struct_map_viewport.html#a4809ed3e847ac06672c9639f7819fd8d" title=" " alt="" coords="169,55,363,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="121,47,156,52,156,57,120,53"/>
+</map>

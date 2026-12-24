@@ -1,0 +1,35 @@
+<map id="split" name="split">
+<area shape="rect" id="Node000001" title="split the string input to reference tokens" alt="" coords="7,124,54,149"/>
+<area shape="poly" id="edge17_Node000001_Node000001" title=" " alt="" coords="8,125,3,116,6,106,15,100,31,97,49,101,57,109,53,113,46,105,31,103,17,105,10,109,8,115,12,123"/>
+<area shape="rect" id="Node000002" href="$namespacedetail.html#a266fb3d4bf633ad6c506434cc91164da" title=" " alt="" coords="500,67,600,92"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="51,121,145,69,209,41,276,21,322,12,358,8,395,11,440,21,483,37,520,57,518,62,481,41,439,26,394,17,358,14,322,17,277,26,210,46,147,74,53,126"/>
+<area shape="rect" id="Node000005" href="$classdetail_1_1parse__error.html#a07046ea9f33d28f120af188ed674d6df" title="create a parse error exception" alt="" coords="102,117,229,157"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="54,134,88,134,88,139,54,139"/>
+<area shape="rect" id="Node000011" href="$namespacedetail.html#a0e971234e72db1e314aa87298e84d1d0" title="string unescaping as described in RFC 6901 (Sect. 4)" alt="" coords="107,265,224,291"/>
+<area shape="poly" id="edge18_Node000001_Node000011" title=" " alt="" coords="46,148,144,253,141,257,42,152"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="520,68,513,58,517,49,529,42,550,40,575,44,585,52,582,56,573,48,550,45,531,47,521,52,519,58,524,65"/>
+<area shape="rect" id="Node000003" href="$namespacedetail.html#a89f967b745cf8df11ba9d59f93d97753" title=" " alt="" coords="668,29,796,55"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="600,67,655,55,657,60,601,72"/>
+<area shape="rect" id="Node000004" href="$namespacedetail.html#ac185140ed8c8fcc07a302a890b714b0d" title=" " alt="" coords="661,103,803,128"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="601,87,655,97,654,103,600,92"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="702,31,695,21,699,11,711,5,732,3,757,6,767,15,764,19,755,11,732,8,713,10,703,15,701,20,706,28"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="702,104,695,94,699,85,711,78,732,76,757,80,767,88,764,92,755,84,732,81,713,83,703,88,701,94,706,101"/>
+<area shape="poly" id="edge8_Node000005_Node000002" title=" " alt="" coords="182,114,221,77,247,59,276,45,306,37,337,33,399,35,456,46,505,60,503,65,455,51,398,40,337,38,307,42,278,50,250,63,225,81,185,118"/>
+<area shape="rect" id="Node000006" href="$classdetail_1_1exception.html#a6b4a786b5c1c25dd3edaceb1bf2d5120" title=" " alt="" coords="295,59,421,99"/>
+<area shape="poly" id="edge9_Node000005_Node000006" title=" " alt="" coords="228,115,281,99,283,104,230,120"/>
+<area shape="rect" id="Node000007" href="$classdetail_1_1exception.html#a8f1eb56b9964c8dd84d89d0da98d883b" title=" " alt="" coords="279,124,437,149"/>
+<area shape="poly" id="edge10_Node000005_Node000007" title=" " alt="" coords="229,134,266,134,266,139,229,139"/>
+<area shape="rect" id="Node000008" href="$classdetail_1_1parse__error.html#a7703a00cc97c4590e56254b62b479ff5" title=" " alt="" coords="295,238,421,278"/>
+<area shape="poly" id="edge12_Node000005_Node000008" title=" " alt="" coords="189,155,229,189,278,224,289,230,286,234,275,228,226,193,186,159"/>
+<area shape="rect" id="Node000010" href="$classdetail_1_1parse__error.html#a19cdccb06cba79d7b4efc51f501ced8b" title=" " alt="" coords="295,174,421,214"/>
+<area shape="poly" id="edge15_Node000005_Node000010" title=" " alt="" coords="230,153,282,169,280,174,228,158"/>
+<area shape="poly" id="edge11_Node000007_Node000002" title=" " alt="" coords="401,121,493,93,494,99,402,126"/>
+<area shape="rect" id="Node000009" href="$classdetail_1_1exception.html#a528d6bc77e88490bbb84cde2222b7ff0" title=" " alt="" coords="487,238,613,278"/>
+<area shape="poly" id="edge13_Node000008_Node000009" title=" " alt="" coords="422,255,473,255,473,261,422,261"/>
+<area shape="poly" id="edge14_Node000009_Node000009" title=" " alt="" coords="515,238,513,228,519,219,531,213,550,211,571,214,583,222,580,226,570,219,550,217,533,219,523,223,519,229,521,237"/>
+<area shape="poly" id="edge16_Node000010_Node000002" title=" " alt="" coords="411,172,438,158,483,129,521,99,525,103,486,133,441,163,414,176"/>
+<area shape="poly" id="edge21_Node000011_Node000011" title=" " alt="" coords="142,266,138,257,140,247,150,241,165,239,183,242,192,250,188,254,181,247,165,244,152,246,145,250,143,256,147,264"/>
+<area shape="rect" id="Node000012" href="$namespacedetail.html#a6fd295e53b1dd4f46e235e6afee26d5e" title="replace all occurrences of a substring by another string" alt="" coords="277,327,439,352"/>
+<area shape="poly" id="edge19_Node000011_Node000012" title=" " alt="" coords="207,288,305,320,304,325,205,293"/>
+<area shape="poly" id="edge20_Node000012_Node000012" title=" " alt="" coords="326,328,319,318,323,308,336,302,358,300,384,304,395,312,392,316,382,308,358,305,338,307,327,312,325,318,331,325"/>
+</map>

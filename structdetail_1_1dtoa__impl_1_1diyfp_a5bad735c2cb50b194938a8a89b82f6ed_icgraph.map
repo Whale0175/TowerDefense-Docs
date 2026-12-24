@@ -1,0 +1,8 @@
+<map id="detail::dtoa_impl::diyfp::normalize" name="detail::dtoa_impl::diyfp::normalize">
+<area shape="rect" id="Node000001" title="normalize x such that the significand is &gt;= 2^(q&#45;1)" alt="" coords="369,29,495,69"/>
+<area shape="rect" id="Node000002" href="$namespacedetail_1_1dtoa__impl.html#a6a5ccf11847aab7a0f42f587b33935df" title=" " alt="" coords="179,29,321,69"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="356,52,322,52,322,47,356,47"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="280,17,270,11,250,8,233,10,223,15,219,21,221,28,216,30,214,20,219,11,231,5,250,3,271,6,283,13"/>
+<area shape="rect" id="Node000003" href="$namespacedetail_1_1dtoa__impl.html#abdf6bc05c54068a5930f66c2e803e8b8" title=" " alt="" coords="5,29,131,69"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="165,52,131,52,131,47,165,47"/>
+</map>

@@ -1,0 +1,37 @@
+<map id="detail::dtoa_impl::grisu2" name="detail::dtoa_impl::grisu2">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,220,131,260"/>
+<area shape="rect" id="Node000002" href="$namespacedetail_1_1dtoa__impl.html#a6a5ccf11847aab7a0f42f587b33935df" title=" " alt="" coords="356,105,499,145"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,218,349,147,351,152,132,223"/>
+<area shape="rect" id="Node000007" href="$namespacedetail_1_1dtoa__impl.html#ad549352ed1a9676a092d143a2daa3dee" title=" " alt="" coords="179,297,304,337"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="115,258,185,289,182,294,113,263"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="392,106,390,96,396,87,408,81,427,79,449,82,461,89,458,93,447,87,427,84,410,86,399,91,396,97,398,104"/>
+<area shape="rect" id="Node000003" href="$structdetail_1_1dtoa__impl_1_1diyfp.html#a5bad735c2cb50b194938a8a89b82f6ed" title="normalize x such that the significand is &gt;= 2^(q&#45;1)" alt="" coords="554,5,679,45"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="462,103,549,55,561,49,563,54,552,60,465,108"/>
+<area shape="rect" id="Node000005" href="$structdetail_1_1dtoa__impl_1_1diyfp.html#a5a9ce83c6c1663c9aaac7ffd9009b971" title="normalize x such that the result has the exponent E" alt="" coords="551,69,682,109"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="498,109,537,102,538,107,499,114"/>
+<area shape="rect" id="Node000006" href="$namespacedetail_1_1dtoa__impl.html#a3c879bf97b806cacbcbb2da07a5ff5c8" title=" " alt="" coords="554,157,679,197"/>
+<area shape="poly" id="edge7_Node000002_Node000006" title=" " alt="" coords="499,142,541,154,540,159,498,147"/>
+<area shape="rect" id="Node000004" href="$structdetail_1_1dtoa__impl_1_1diyfp.html#a7c8377d2b931fcb3088d54c41b99c53b" title=" " alt="" coords="731,233,856,273"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="668,43,684,55,719,95,746,139,783,219,778,221,742,142,714,98,681,59,665,47"/>
+<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="666,107,684,119,735,170,774,220,770,224,731,173,681,123,663,112"/>
+<area shape="poly" id="edge8_Node000006_Node000006" title=" " alt="" coords="583,158,581,148,587,139,599,133,617,131,638,134,649,141,646,145,636,139,617,136,600,138,590,143,586,149,588,156"/>
+<area shape="poly" id="edge12_Node000007_Node000007" title=" " alt="" coords="208,298,206,288,212,279,223,273,241,271,262,274,273,281,270,285,260,279,241,276,225,278,215,283,212,289,213,296"/>
+<area shape="rect" id="Node000008" href="$namespacedetail_1_1dtoa__impl.html#a29ae6574f6be09a5c8ab08da9a3f71b4" title=" " alt="" coords="352,230,503,285"/>
+<area shape="poly" id="edge10_Node000007_Node000008" title=" " alt="" coords="303,295,338,283,339,288,305,300"/>
+<area shape="rect" id="Node000009" href="$namespacedetail_1_1dtoa__impl.html#ae877aa13ab872c99a1c614e5e1524807" title=" " alt="" coords="365,333,490,373"/>
+<area shape="poly" id="edge13_Node000007_Node000009" title=" " alt="" coords="305,327,351,336,350,341,304,332"/>
+<area shape="rect" id="Node000013" href="$structdetail_1_1dtoa__impl_1_1diyfp.html#a046c61f2c13411677eedfb5b9b7a8226" title="returns x * y" alt="" coords="365,425,490,465"/>
+<area shape="poly" id="edge21_Node000007_Node000013" title=" " alt="" coords="273,335,388,415,384,420,270,340"/>
+<area shape="poly" id="edge11_Node000008_Node000008" title=" " alt="" coords="391,230,391,220,398,211,410,205,427,203,448,206,460,214,457,218,446,211,427,209,411,211,401,215,396,222,396,230"/>
+<area shape="poly" id="edge16_Node000009_Node000009" title=" " alt="" coords="392,334,390,324,396,315,408,309,427,307,449,310,461,317,458,321,447,315,427,312,410,314,399,319,396,325,398,332"/>
+<area shape="rect" id="Node000010" href="$namespacedetail_1_1dtoa__impl.html#a04eb234a28617519974fc962cd4da666" title=" " alt="" coords="551,245,683,285"/>
+<area shape="poly" id="edge14_Node000009_Node000010" title=" " alt="" coords="470,331,559,289,562,294,473,336"/>
+<area shape="rect" id="Node000011" href="$namespacedetail_1_1dtoa__impl.html#a73a15efcb5c2157ea0e1375b98ef0e83" title=" " alt="" coords="554,333,679,373"/>
+<area shape="poly" id="edge17_Node000009_Node000011" title=" " alt="" coords="490,351,540,351,540,356,490,356"/>
+<area shape="rect" id="Node000012" href="$structdetail_1_1dtoa__impl_1_1diyfp.html#a75142bace0b78b1e1433b1d35a7ff252" title="returns x &#45; y" alt="" coords="554,397,679,437"/>
+<area shape="poly" id="edge19_Node000009_Node000012" title=" " alt="" coords="488,371,545,390,543,395,486,376"/>
+<area shape="poly" id="edge15_Node000010_Node000010" title=" " alt="" coords="583,246,581,236,587,227,599,221,617,219,638,222,649,229,646,233,636,227,617,224,600,226,590,231,586,237,588,244"/>
+<area shape="poly" id="edge18_Node000011_Node000011" title=" " alt="" coords="583,334,581,324,587,315,599,309,617,307,638,310,649,317,646,321,636,315,617,312,600,314,590,319,586,325,588,332"/>
+<area shape="poly" id="edge20_Node000012_Node000004" title=" " alt="" coords="663,395,681,383,731,333,770,283,774,286,735,337,684,387,666,399"/>
+<area shape="poly" id="edge22_Node000013_Node000004" title=" " alt="" coords="491,461,535,468,585,471,635,465,659,458,681,447,702,432,720,414,749,371,769,326,782,286,787,287,774,327,754,373,724,417,705,436,684,452,661,463,636,470,585,476,535,474,490,466"/>
+</map>

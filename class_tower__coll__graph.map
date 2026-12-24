@@ -1,0 +1,9 @@
+<map id="Tower" name="Tower">
+<area shape="rect" id="Node000001" title=" " alt="" coords="104,197,160,223"/>
+<area shape="rect" id="Node000002" href="$struct_tower_definition.html" title=" " alt="" coords="5,101,115,127"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="69,139,86,172,113,195,110,199,82,175,65,141"/>
+<area shape="rect" id="Node000003" href="$struct_tower_boosts.html" title=" " alt="" coords="11,5,109,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="63,45,63,101,57,101,57,45"/>
+<area shape="rect" id="Node000004" href="$struct_grid_point.html" title=" " alt="" coords="139,101,215,127"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="168,140,140,198,135,196,163,138"/>
+</map>

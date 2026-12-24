@@ -1,0 +1,25 @@
+<map id="detail::parse_error::create" name="detail::parse_error::create">
+<area shape="rect" id="Node000001" title="create a parse error exception" alt="" coords="5,92,132,132"/>
+<area shape="rect" id="Node000002" href="$namespacedetail.html#a266fb3d4bf633ad6c506434cc91164da" title=" " alt="" coords="398,100,498,125"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,90,125,52,151,34,179,20,223,7,259,3,295,7,338,20,365,33,390,51,429,87,425,91,387,55,363,38,336,25,294,12,259,8,224,12,181,25,153,39,128,56,89,94"/>
+<area shape="rect" id="Node000005" href="$classdetail_1_1exception.html#a6b4a786b5c1c25dd3edaceb1bf2d5120" title=" " alt="" coords="196,35,321,75"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="132,91,182,75,183,80,133,96"/>
+<area shape="rect" id="Node000006" href="$classdetail_1_1exception.html#a8f1eb56b9964c8dd84d89d0da98d883b" title=" " alt="" coords="180,100,337,125"/>
+<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="132,110,166,110,166,115,132,115"/>
+<area shape="rect" id="Node000007" href="$classdetail_1_1parse__error.html#a7703a00cc97c4590e56254b62b479ff5" title=" " alt="" coords="195,214,322,254"/>
+<area shape="poly" id="edge10_Node000001_Node000007" title=" " alt="" coords="93,130,132,165,181,199,192,205,190,210,179,204,129,169,89,134"/>
+<area shape="rect" id="Node000009" href="$classdetail_1_1parse__error.html#a19cdccb06cba79d7b4efc51f501ced8b" title=" " alt="" coords="195,150,322,190"/>
+<area shape="poly" id="edge13_Node000001_Node000009" title=" " alt="" coords="133,129,183,144,181,149,132,134"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="418,101,412,91,415,81,427,75,448,73,473,77,483,85,480,89,471,81,448,78,429,80,419,85,417,91,422,98"/>
+<area shape="rect" id="Node000003" href="$namespacedetail.html#a89f967b745cf8df11ba9d59f93d97753" title=" " alt="" coords="566,62,694,88"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="498,99,554,88,555,93,499,105"/>
+<area shape="rect" id="Node000004" href="$namespacedetail.html#ac185140ed8c8fcc07a302a890b714b0d" title=" " alt="" coords="559,136,701,161"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="499,119,553,130,552,136,498,125"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="600,64,594,54,597,44,609,38,630,36,655,39,665,48,662,52,653,44,630,41,611,43,601,48,599,53,604,61"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="600,137,594,127,597,117,609,111,630,109,655,113,665,121,662,125,653,117,630,114,611,116,601,121,599,127,604,134"/>
+<area shape="poly" id="edge9_Node000006_Node000002" title=" " alt="" coords="338,110,384,110,384,115,338,115"/>
+<area shape="rect" id="Node000008" href="$classdetail_1_1exception.html#a528d6bc77e88490bbb84cde2222b7ff0" title=" " alt="" coords="385,214,511,254"/>
+<area shape="poly" id="edge11_Node000007_Node000008" title=" " alt="" coords="322,231,371,231,371,236,322,236"/>
+<area shape="poly" id="edge12_Node000008_Node000008" title=" " alt="" coords="414,214,412,204,417,195,429,189,448,187,469,190,481,197,478,202,468,195,448,192,431,194,421,199,417,205,419,213"/>
+<area shape="poly" id="edge14_Node000009_Node000002" title=" " alt="" coords="321,148,391,126,393,132,323,153"/>
+</map>

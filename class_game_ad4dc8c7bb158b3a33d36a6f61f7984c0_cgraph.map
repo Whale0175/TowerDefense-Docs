@@ -1,0 +1,10 @@
+<map id="Game::toggleCarriedMagic" name="Game::toggleCarriedMagic">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,43,181,68"/>
+<area shape="rect" id="Node000002" href="$class_game.html#a569d6d7d30d6f83b472124426b3c97c7" title=" " alt="" coords="229,5,368,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,40,215,30,216,36,164,45"/>
+<area shape="rect" id="Node000003" href="$_save_data_8cpp.html#ae6b3b3dac8d894d11a6e9d04eed2193b" title=" " alt="" coords="243,79,355,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="167,65,229,77,228,82,166,71"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="269,80,263,70,266,61,279,54,299,52,323,56,333,64,330,68,321,60,299,57,280,59,270,64,268,70,274,77"/>
+<area shape="rect" id="Node000004" href="$classbasic__json.html#a747556bff4401cf0630974fb099a70a2" title=" " alt="" coords="416,79,537,104"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="355,89,402,89,402,94,355,94"/>
+</map>

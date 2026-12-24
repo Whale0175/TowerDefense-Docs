@@ -1,0 +1,8 @@
+<map id="map_editor.MapEditor.resize_map" name="map_editor.MapEditor.resize_map">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,225,56"/>
+<area shape="rect" id="Node000002" href="$classmap__editor_1_1_map_editor.html#ae055cc5197a605df96798a2ab7fb97d6" title=" " alt="" coords="273,5,485,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,30,259,27,260,32,226,35"/>
+<area shape="rect" id="Node000003" href="$classmap__editor_1_1_map_editor.html#a90b7537846420752425d0c17ac70d80e" title=" " alt="" coords="533,23,725,63"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="226,41,520,41,520,46,226,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="486,26,520,30,520,35,485,31"/>
+</map>

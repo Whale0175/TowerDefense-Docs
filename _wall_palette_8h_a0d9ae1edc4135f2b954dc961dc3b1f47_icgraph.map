@@ -1,0 +1,15 @@
+<map id="getWallShapeColor" name="getWallShapeColor">
+<area shape="rect" id="Node000001" title=" " alt="" coords="567,31,700,56"/>
+<area shape="poly" id="edge7_Node000001_Node000001" title=" " alt="" coords="665,20,656,12,633,9,614,11,604,16,602,22,608,29,603,32,597,22,600,13,613,6,633,4,658,8,669,16"/>
+<area shape="rect" id="Node000002" href="$class_game_u_i.html#ad7e0435c494fee64c3fc72007c706051" title=" " alt="" coords="399,5,503,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="553,35,503,28,504,23,553,30"/>
+<area shape="rect" id="Node000006" href="$class_map_renderer.html#aebdb639a696a51a6352d59c9ed03dcbd" title=" " alt="" coords="384,55,519,80"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="553,57,519,61,519,56,552,51"/>
+<area shape="rect" id="Node000003" href="$class_game.html#a15ddd769261d923827a3cdf41499c843" title=" " alt="" coords="235,31,336,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="386,31,337,38,336,33,385,25"/>
+<area shape="rect" id="Node000004" href="$class_game.html#a1ab78f5ed0d5ea879157357cf2fb2afa" title=" " alt="" coords="104,31,187,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="221,46,187,46,187,41,221,41"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,31,56,56"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="90,46,56,46,56,41,90,41"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="370,58,336,53,336,48,370,53"/>
+</map>

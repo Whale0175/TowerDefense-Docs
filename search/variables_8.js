@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['halfhealthabilitypending_0',['halfHealthAbilityPending',['../struct_enemy.html#aa07065d299effc4f54f2ce153bae1836',1,'Enemy']]],
+  ['halfhealthabilitytriggered_1',['halfHealthAbilityTriggered',['../struct_enemy.html#a4eccaecd32ad030db35797260d5c7266',1,'Enemy']]],
+  ['halfhealthburrowduration_2',['halfHealthBurrowDuration',['../struct_enemy_definition.html#a93e82ae98f388514916646b10cea21d3',1,'EnemyDefinition']]],
+  ['halfhealthtowerdisablechargeduration_3',['halfHealthTowerDisableChargeDuration',['../struct_enemy_definition.html#ad58b7e6ffb413b3e2f47be3f0c77d971',1,'EnemyDefinition']]],
+  ['halfhealthtowerdisableduration_4',['halfHealthTowerDisableDuration',['../struct_enemy_definition.html#a48dc1d260d8ed9a80562df66448482a4',1,'EnemyDefinition']]],
+  ['halfhealthtowerdisableradius_5',['halfHealthTowerDisableRadius',['../struct_enemy_definition.html#a5e2ef82d2f4ea199358f18a01aad7294',1,'EnemyDefinition']]],
+  ['hascjkfont_6',['hasCjkFont',['../class_game_u_i.html#a25e7efd0c218bc258624da4eabbd905a',1,'GameUI']]],
+  ['haslockedwalls_7',['hasLockedWalls',['../struct_saved_level_state.html#adaf1a8c3b8430917fb0ed04a9239e558',1,'SavedLevelState']]],
+  ['haswallhand_8',['hasWallHand',['../struct_saved_level_state.html#ad8c0d1712ba2948664bdf84993ba2f4c',1,'SavedLevelState']]],
+  ['health_9',['health',['../struct_enemy.html#aedd5e7bf8ef07ee97be433c853a10d8d',1,'Enemy::health'],['../struct_enemy_definition.html#a930be302f0c7e03801856532e0001a19',1,'EnemyDefinition::health']]],
+  ['height_10',['height',['../class_map.html#a0546fef98caebe38385bb2e0c7a15da1',1,'Map::height'],['../class_path_finder.html#a9b2b0829aac4e1e5c74307571e26071e',1,'PathFinder::height'],['../struct_level_data.html#a7f1adc4c840e3ad346918e5f3e65650f',1,'LevelData::height'],['../struct_tower_definition.html#af4ca19b2aa4da5c58b48a75e97e0eb16',1,'TowerDefinition::height'],['../classmap__editor_1_1_map_editor.html#a844b565be128ee94fed552f2d9e3d85b',1,'map_editor.MapEditor.height']]],
+  ['height_5fentry_11',['height_entry',['../classmap__editor_1_1_map_editor.html#a738dd1a843ffb436956c3c763ed9468c',1,'map_editor::MapEditor']]],
+  ['height_5fvar_12',['height_var',['../classmap__editor_1_1_map_editor.html#a2e8e7345ec0d83d02c496e7d055c6f15',1,'map_editor::MapEditor']]],
+  ['hoveredcell_13',['hoveredCell',['../class_game.html#abab47dbe986e0f3e6a599ee5122fdfd3',1,'Game']]],
+  ['hp_14',['hp',['../struct_player_data.html#a4f70dec819b805abae6dd5eb1300959c',1,'PlayerData']]],
+  ['https_15',['https',['../classbasic__json.html#ac584d4daeed6b9912cd66195557c0924',1,'basic_json::https'],['../classbasic__json.html#a667825e6f44da16a69e2c03ede29c8cf',1,'basic_json::https'],['../classbasic__json.html#a5b48dd519f3f0a4129e2524a6495a49c',1,'basic_json::https'],['../classbasic__json.html#a09a3d4d716a8f16ce7180877faa46548',1,'basic_json::https'],['../classbasic__json.html#a351492b9d67a79ab4e41f5c7d9745282',1,'basic_json::https'],['../classbasic__json.html#afe1064715ac733ce1f0ee113c22e8aa8',1,'basic_json::https'],['../classbasic__json.html#a73ca12b7ff58511eebb457cd8c1b1fd8',1,'basic_json::https'],['../classbasic__json.html#afe68de7b51641067cf4dd5c395648779',1,'basic_json::https'],['../classbasic__json.html#a4665f3aa8051b2b4d98194ff306722d5',1,'basic_json::https'],['../classbasic__json.html#a11e91e324e7d50d0462c0de1f8402b9f',1,'basic_json::https'],['../json_8hpp.html#aef550006585f6a9f1c66b30093864081',1,'https:&#160;json.hpp'],['../namespaceliterals_1_1json__literals.html#a3f8774fc4f72cf26a3c4854bf29ad622',1,'https:&#160;json.hpp'],['../namespaceliterals_1_1json__literals.html#a3f8774fc4f72cf26a3c4854bf29ad622',1,'literals::https'],['../namespaceliterals_1_1json__literals.html#a3f8774fc4f72cf26a3c4854bf29ad622',1,'literals::json_literals::https'],['../namespacestd.html#a23c62d878712c9bcc59f77d616982548',1,'std::https']]]
+];

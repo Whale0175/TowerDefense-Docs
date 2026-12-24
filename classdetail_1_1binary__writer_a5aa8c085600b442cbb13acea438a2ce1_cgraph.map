@@ -1,0 +1,9 @@
+<map id="detail::binary_writer::write_bson_string" name="detail::binary_writer::write_bson_string">
+<area shape="rect" id="Node000001" title="Writes a BSON element with key name and string value value." alt="" coords="5,37,140,77"/>
+<area shape="rect" id="Node000002" href="$classdetail_1_1binary__writer.html#aec35b5420c48539db2959ef88ae296d5" title="Writes the given element_type and name to the output adapter." alt="" coords="188,5,363,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,44,174,39,175,44,140,49"/>
+<area shape="rect" id="Node000004" href="$classdetail_1_1binary__writer.html#a16f4a052a5ed6be1369723de1e31d429" title=" " alt="" coords="208,69,343,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="140,65,195,74,194,79,140,71"/>
+<area shape="rect" id="Node000003" href="$classdetail_1_1binary__writer.html#a2822d4a58bbb0dc2198686da430e8906" title=" " alt="" coords="411,5,545,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="363,23,397,23,397,28,363,28"/>
+</map>

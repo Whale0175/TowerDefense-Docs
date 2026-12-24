@@ -1,0 +1,17 @@
+<map id="map_editor.MapEditor.remove_wave" name="map_editor.MapEditor.remove_wave">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,60,235,85"/>
+<area shape="rect" id="Node000002" href="$classmap__editor_1_1_map_editor.html#a172dd005ff57c703aeb0922f8488b946" title=" " alt="" coords="283,53,475,93"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="235,70,269,70,269,75,235,75"/>
+<area shape="rect" id="Node000003" href="$json_8hpp.html#a3b9469fd6feab938e2d0f7bf50f17ea6" title=" " alt="" coords="591,31,646,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="474,58,578,46,578,51,475,64"/>
+<area shape="rect" id="Node000007" href="$classmap__editor_1_1_map_editor.html#aa17e47d00abcee668fc25eb21582c097" title=" " alt="" coords="523,81,715,121"/>
+<area shape="poly" id="edge8_Node000002_Node000007" title=" " alt="" coords="475,81,510,85,509,91,475,87"/>
+<area shape="poly" id="edge7_Node000003_Node000003" title=" " alt="" coords="589,32,583,22,586,13,598,6,619,4,643,8,654,16,650,20,641,12,619,9,600,11,590,16,588,22,593,29"/>
+<area shape="rect" id="Node000004" href="$json_8hpp.html#ab0730fc0bcd802d002787fef6e127a12" title=" " alt="" coords="763,31,833,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="646,41,749,41,749,46,646,46"/>
+<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="779,32,775,22,777,13,785,6,798,4,813,7,820,16,816,19,811,12,798,9,787,11,781,16,780,22,784,30"/>
+<area shape="rect" id="Node000005" href="$json_8hpp.html#a10f838a4c23b8c04fa6d7d5af60768ab" title=" " alt="" coords="881,5,935,31"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="833,33,867,25,869,30,834,38"/>
+<area shape="rect" id="Node000006" href="$json_8hpp.html#a7e2cfb21be9900541239dfeb047c9312" title=" " alt="" coords="887,55,929,80"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="834,48,874,57,873,62,833,54"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="map_editor.MapEditor.read_enemy_fields" name="map_editor.MapEditor.read_enemy_fields">
+<area shape="rect" id="Node000001" title=" " alt="" coords="245,37,424,77"/>
+<area shape="rect" id="Node000002" href="$classmap__editor_1_1_map_editor.html#a26c184f8300f35b9bbf7fa55d3d2e16e" title=" " alt="" coords="14,5,189,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="231,46,188,40,189,35,232,41"/>
+<area shape="rect" id="Node000003" href="$classmap__editor_1_1_map_editor.html#ab7d5db583f24cb7c2c2f3e437f6251de" title=" " alt="" coords="5,69,197,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="232,74,198,79,197,74,231,69"/>
+</map>

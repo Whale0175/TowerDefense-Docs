@@ -1,0 +1,11 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,92,152,117"/>
+<area shape="rect" id="Node000001" href="$structdetail_1_1has__key__compare.html" title=" " alt="" coords="201,5,400,31"/>
+<area shape="poly" id="edge104_Node000000_Node000001" title=" " alt="" coords="112,83,153,61,199,41,240,28,241,33,201,46,155,66,115,87"/>
+<area shape="rect" id="Node000002" href="$structdetail_1_1is__basic__json__context.html" title=" " alt="" coords="200,55,401,95"/>
+<area shape="poly" id="edge105_Node000000_Node000002" title=" " alt="" coords="166,91,200,86,200,91,166,96"/>
+<area shape="rect" id="Node000003" href="$structdetail_1_1negation.html" title=" " alt="" coords="229,120,372,145"/>
+<area shape="poly" id="edge106_Node000000_Node000003" title=" " alt="" coords="166,113,230,121,229,126,166,118"/>
+<area shape="rect" id="Node000004" href="$classstd_1_1tuple__size_3_1_1nlohmann_1_1detail_1_1iteration__proxy__value_3_01_iterator_type_01_4_01_4.html" title=" " alt="" coords="211,169,390,224"/>
+<area shape="poly" id="edge107_Node000000_Node000004" title=" " alt="" coords="123,121,201,154,231,167,229,172,199,159,121,126"/>
+</map>

@@ -1,0 +1,37 @@
+<map id="detail::binary_writer::write_bson_entry_header" name="detail::binary_writer::write_bson_entry_header">
+<area shape="rect" id="Node000001" title="Writes the given element_type and name to the output adapter." alt="" coords="799,261,973,301"/>
+<area shape="rect" id="Node000002" href="$classdetail_1_1binary__writer.html#a3da500027916d93a83e7922006ddc331" title="Writes a BSON element with key name and array value." alt="" coords="608,5,743,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="870,249,852,207,825,156,791,105,749,59,732,48,735,43,752,55,795,101,830,154,856,205,875,247"/>
+<area shape="rect" id="Node000006" href="$classdetail_1_1binary__writer.html#aec965617342a951a3b60f89fcf2e633d" title="Writes a BSON element with key name and object value." alt="" coords="5,292,176,332"/>
+<area shape="poly" id="edge18_Node000001_Node000006" title=" " alt="" coords="879,315,863,361,837,415,801,467,778,489,752,508,708,528,663,540,616,546,569,545,522,539,474,528,382,496,296,455,221,410,159,368,115,335,119,330,162,364,224,405,299,450,384,491,476,523,522,534,569,540,616,540,662,535,706,523,749,503,775,485,797,464,833,413,858,359,874,314"/>
+<area shape="rect" id="Node000007" href="$classdetail_1_1binary__writer.html#a15de15c0a19048ca8377b0d076b4a785" title="Writes a BSON element with key name and binary value value." alt="" coords="608,69,743,109"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="863,251,815,187,784,154,749,123,730,112,733,107,752,119,787,150,819,184,867,248"/>
+<area shape="rect" id="Node000008" href="$classdetail_1_1binary__writer.html#a1981a99a95f67eb1d433077e736b0f74" title="Writes a BSON element with key name and boolean value value." alt="" coords="603,133,747,173"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="848,255,802,221,749,188,726,176,728,171,752,183,805,217,851,251"/>
+<area shape="rect" id="Node000009" href="$classdetail_1_1binary__writer.html#a9bd4a3aae88527f267ffd607d89f4a57" title="Writes a BSON element with key name and double value value." alt="" coords="607,197,744,237"/>
+<area shape="poly" id="edge12_Node000001_Node000009" title=" " alt="" coords="806,260,741,240,742,235,807,255"/>
+<area shape="rect" id="Node000010" href="$classdetail_1_1binary__writer.html#a1c1c00c936b40970ec1305dce7e266e3" title="Writes a BSON element with key name and integer value." alt="" coords="606,261,745,301"/>
+<area shape="poly" id="edge14_Node000001_Node000010" title=" " alt="" coords="785,284,745,284,745,279,785,279"/>
+<area shape="rect" id="Node000011" href="$classdetail_1_1binary__writer.html#aaf86b30c0beb86fafdb0cad5573ce753" title="Writes a BSON element with key name and null value." alt="" coords="608,325,743,365"/>
+<area shape="poly" id="edge16_Node000001_Node000011" title=" " alt="" coords="807,308,742,328,741,323,806,303"/>
+<area shape="rect" id="Node000012" href="$classdetail_1_1binary__writer.html#a5aa8c085600b442cbb13acea438a2ce1" title="Writes a BSON element with key name and string value value." alt="" coords="608,389,743,429"/>
+<area shape="poly" id="edge19_Node000001_Node000012" title=" " alt="" coords="851,312,805,346,752,380,728,392,726,387,749,375,802,341,848,308"/>
+<area shape="rect" id="Node000013" href="$classdetail_1_1binary__writer.html#ab58b6af7866fc56b9c4b326b4db62e12" title="Writes a BSON element with key name and unsigned value." alt="" coords="600,453,751,493"/>
+<area shape="poly" id="edge21_Node000001_Node000013" title=" " alt="" coords="867,315,819,379,787,413,752,443,733,456,730,451,749,439,784,409,815,375,863,312"/>
+<area shape="rect" id="Node000003" href="$classdetail_1_1binary__writer.html#a882debd723dd172f42e0690f84d4b94f" title="Serializes the JSON value j to BSON and associates it with the key name." alt="" coords="407,229,552,269"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="631,53,602,71,565,110,534,154,494,231,489,228,530,152,561,107,598,67,628,49"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="488,216,505,176,529,131,560,84,598,43,606,37,609,42,602,47,564,87,533,133,509,179,493,218"/>
+<area shape="rect" id="Node000004" href="$classdetail_1_1binary__writer.html#a93441bda8d804f4e93742f3cf3868da4" title=" " alt="" coords="224,229,359,269"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="393,252,359,252,359,247,393,247"/>
+<area shape="rect" id="Node000005" href="$classdetail_1_1binary__writer.html#a1aae361b7492825979cbb80245b9c0d6" title=" " alt="" coords="23,228,158,268"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="210,251,158,251,158,246,210,246"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="214,276,156,295,154,289,213,271"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="190,302,272,292,358,279,410,267,411,272,359,284,273,298,190,307"/>
+<area shape="poly" id="edge9_Node000007_Node000003" title=" " alt="" coords="609,118,602,123,570,149,541,178,497,231,493,227,537,175,566,145,598,119,606,114"/>
+<area shape="poly" id="edge11_Node000008_Node000003" title=" " alt="" coords="615,181,601,188,518,232,515,227,599,183,613,177"/>
+<area shape="poly" id="edge13_Node000009_Node000003" title=" " alt="" coords="594,233,553,240,552,235,593,228"/>
+<area shape="poly" id="edge15_Node000010_Node000003" title=" " alt="" coords="592,270,552,264,553,259,593,265"/>
+<area shape="poly" id="edge17_Node000011_Node000003" title=" " alt="" coords="613,322,599,316,515,272,518,267,601,311,615,317"/>
+<area shape="poly" id="edge20_Node000012_Node000003" title=" " alt="" coords="606,385,598,379,566,353,537,324,493,271,497,268,541,320,570,349,602,375,609,380"/>
+<area shape="poly" id="edge22_Node000013_Node000003" title=" " alt="" coords="604,448,598,443,558,401,526,353,502,307,486,271,491,268,507,304,531,350,563,397,602,439,607,444"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="detail::binary_writer::get_cbor_float_prefix" name="detail::binary_writer::get_cbor_float_prefix">
+<area shape="rect" id="Node000001" title=" " alt="" coords="381,73,531,113"/>
+<area shape="rect" id="Node000002" href="$classdetail_1_1binary__writer.html#ae17b8f4f14cdf533e19c170c1f67651a" title=" " alt="" coords="188,73,333,113"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="368,96,334,96,334,91,368,91"/>
+<area shape="rect" id="Node000003" href="$classdetail_1_1binary__writer.html#ae6ab36b61e8ad346e75d9f9abc983d4c" title=" " alt="" coords="5,29,140,69"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="174,76,139,68,141,62,175,71"/>
+<area shape="rect" id="Node000004" href="$classdetail_1_1binary__writer.html#adc3dbefa80134d3530a1b3f1c9629586" title=" " alt="" coords="5,117,140,157"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="175,116,141,124,139,119,174,111"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="104,17,93,11,73,8,55,10,44,15,40,21,42,28,37,30,35,20,41,11,54,5,73,3,95,6,107,13"/>
+<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="104,105,93,99,73,96,55,98,44,103,40,109,42,116,37,118,35,108,41,99,54,93,73,91,95,94,107,101"/>
+</map>

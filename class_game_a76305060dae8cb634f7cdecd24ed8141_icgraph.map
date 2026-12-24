@@ -1,0 +1,14 @@
+<map id="Game::canPlaceWallCard" name="Game::canPlaceWallCard">
+<area shape="rect" id="Node000001" title=" " alt="" coords="681,31,853,56"/>
+<area shape="rect" id="Node000002" href="$class_game.html#a363f2eb3df347e7e0bb1e9554a83ea70" title=" " alt="" coords="433,5,633,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="667,35,633,31,634,26,668,30"/>
+<area shape="rect" id="Node000006" href="$class_game.html#a15ddd769261d923827a3cdf41499c843" title=" " alt="" coords="259,56,361,81"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="668,51,361,69,361,63,667,46"/>
+<area shape="rect" id="Node000003" href="$class_game.html#a79f698dda206dd7a9bed28b3f88bdc38" title=" " alt="" coords="235,7,385,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="420,21,385,22,385,16,420,16"/>
+<area shape="rect" id="Node000004" href="$class_game.html#a1ab78f5ed0d5ea879157357cf2fb2afa" title=" " alt="" coords="104,32,187,57"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="221,36,187,41,187,36,220,30"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,32,56,57"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="90,47,56,47,56,42,90,42"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="245,62,187,53,188,48,246,57"/>
+</map>

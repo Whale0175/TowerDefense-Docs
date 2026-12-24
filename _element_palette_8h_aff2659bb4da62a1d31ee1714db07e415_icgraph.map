@@ -1,0 +1,21 @@
+<map id="getElementColor" name="getElementColor">
+<area shape="rect" id="Node000001" title=" " alt="" coords="613,80,732,105"/>
+<area shape="poly" id="edge11_Node000001_Node000001" title=" " alt="" coords="708,70,698,62,673,59,652,61,641,65,638,71,644,78,640,81,633,72,637,62,650,56,673,53,700,57,711,66"/>
+<area shape="rect" id="Node000002" href="$class_enemy_renderer.html#ac07eaff59c748b69c986775fd4d6b4f1" title=" " alt="" coords="399,5,550,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="634,76,564,44,529,33,531,28,566,40,637,71"/>
+<area shape="rect" id="Node000006" href="$class_game_u_i.html#ad7e0435c494fee64c3fc72007c706051" title=" " alt="" coords="423,55,527,80"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="599,86,527,77,527,71,600,81"/>
+<area shape="rect" id="Node000007" href="$class_tower_renderer.html#a708fcf4e0f67a8107b0987329d808726" title=" " alt="" coords="403,104,546,129"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="600,104,547,111,546,105,599,99"/>
+<area shape="rect" id="Node000008" href="$class_tower_renderer.html#a74dcbc778ddc54c4c61fd17041eca351" title=" " alt="" coords="384,154,565,194"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="633,114,566,143,532,156,531,151,564,138,631,109"/>
+<area shape="rect" id="Node000003" href="$class_game.html#a15ddd769261d923827a3cdf41499c843" title=" " alt="" coords="235,80,336,105"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="406,37,385,44,309,82,307,77,383,40,404,32"/>
+<area shape="rect" id="Node000004" href="$class_game.html#a1ab78f5ed0d5ea879157357cf2fb2afa" title=" " alt="" coords="104,80,187,105"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="221,95,187,95,187,90,221,90"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,80,56,105"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="90,95,56,95,56,90,90,90"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="409,79,337,89,336,83,408,73"/>
+<area shape="poly" id="edge8_Node000007_Node000003" title=" " alt="" coords="390,109,336,102,336,96,390,103"/>
+<area shape="poly" id="edge10_Node000008_Node000003" title=" " alt="" coords="403,151,383,143,310,108,312,103,385,138,405,146"/>
+</map>

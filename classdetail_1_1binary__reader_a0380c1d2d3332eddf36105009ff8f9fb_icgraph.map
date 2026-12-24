@@ -1,0 +1,28 @@
+<map id="detail::binary_reader::get_ubjson_size_type" name="detail::binary_reader::get_ubjson_size_type">
+<area shape="rect" id="Node000001" title="determine the type and size for a container" alt="" coords="1244,82,1400,122"/>
+<area shape="rect" id="Node000002" href="$classdetail_1_1binary__reader.html#a87e4355139f3a972aa456a3ed465606e" title=" " alt="" coords="605,52,743,92"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1230,100,744,78,744,73,1230,95"/>
+<area shape="rect" id="Node000004" href="$classdetail_1_1binary__reader.html#ad579eccbac92a913ebe15a4341c4daad" title=" " alt="" coords="5,119,144,159"/>
+<area shape="poly" id="edge17_Node000001_Node000004" title=" " alt="" coords="1247,80,1174,60,1086,39,991,24,895,18,464,18,385,13,322,8,293,9,263,14,230,25,193,43,177,56,169,72,161,89,146,106,124,121,121,117,142,103,156,86,164,69,173,53,191,38,228,20,261,9,292,4,322,3,385,8,464,12,895,13,992,19,1087,34,1176,55,1249,75"/>
+<area shape="rect" id="Node000007" href="$classdetail_1_1binary__reader.html#a468f6555260ea65d96b91dfd6547f2d6" title=" " alt="" coords="1021,110,1196,150"/>
+<area shape="poly" id="edge11_Node000001_Node000007" title=" " alt="" coords="1230,117,1196,121,1196,116,1230,111"/>
+<area shape="rect" id="Node000003" href="$classdetail_1_1binary__reader.html#a45cdf02020f3bc5c27fada582f37516c" title=" " alt="" coords="396,116,535,156"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="619,100,536,126,534,121,618,95"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="519,109,604,83,605,88,521,114"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="382,147,145,148,145,143,382,142"/>
+<area shape="rect" id="Node000005" href="$classdetail_1_1binary__reader.html#a34939b49c32be48c7385c11f77cd17fc" title=" " alt="" coords="192,52,348,92"/>
+<area shape="poly" id="edge6_Node000003_Node000005" title=" " alt="" coords="390,115,331,95,332,90,391,110"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="158,128,396,127,396,133,158,134"/>
+<area shape="poly" id="edge7_Node000005_Node000002" title=" " alt="" coords="362,70,605,70,605,75,362,75"/>
+<area shape="poly" id="edge8_Node000005_Node000004" title=" " alt="" coords="199,99,135,121,134,116,197,94"/>
+<area shape="rect" id="Node000006" href="$classdetail_1_1binary__reader.html#a8e1b5452ae426e1d7b48761859e7f52d" title=" " alt="" coords="5,52,144,92"/>
+<area shape="poly" id="edge9_Node000005_Node000006" title=" " alt="" coords="179,75,144,75,144,70,179,70"/>
+<area shape="poly" id="edge10_Node000006_Node000006" title=" " alt="" coords="107,41,96,34,75,31,56,33,45,38,41,44,43,52,38,53,36,43,42,34,55,28,75,26,98,29,110,36"/>
+<area shape="rect" id="Node000008" href="$classdetail_1_1binary__reader.html#abcd1952c7d1c9f4b5f93da9f62e23320" title=" " alt="" coords="813,118,973,158"/>
+<area shape="poly" id="edge12_Node000007_Node000008" title=" " alt="" coords="1007,145,974,146,973,141,1007,140"/>
+<area shape="poly" id="edge16_Node000008_Node000001" title=" " alt="" coords="987,157,1036,164,1088,168,1142,167,1195,159,1245,142,1288,120,1290,124,1247,147,1197,164,1143,172,1088,173,1035,169,987,162"/>
+<area shape="poly" id="edge15_Node000008_Node000007" title=" " alt="" coords="987,123,1021,122,1021,127,987,128"/>
+<area shape="rect" id="Node000009" href="$classdetail_1_1binary__reader.html#a3e86be40b4ec5679c13147056fb089c8" title=" " alt="" coords="583,117,765,172"/>
+<area shape="poly" id="edge13_Node000008_Node000009" title=" " alt="" coords="800,143,766,144,765,139,799,138"/>
+<area shape="poly" id="edge14_Node000009_Node000003" title=" " alt="" coords="569,143,535,142,535,136,569,138"/>
+</map>

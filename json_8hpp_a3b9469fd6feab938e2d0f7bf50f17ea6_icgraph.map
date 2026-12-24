@@ -1,0 +1,26 @@
+<map id="insert" name="insert">
+<area shape="rect" id="Node000001" title=" " alt="" coords="523,141,577,166"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="580,130,571,122,550,119,532,121,523,126,521,132,526,139,521,142,515,132,519,123,531,116,550,114,573,117,583,126"/>
+<area shape="rect" id="Node000002" href="$json_8hpp.html#a24dc5cf8a1322b15ccc8089efc6354fe" title=" " alt="" coords="351,62,406,87"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="522,134,473,102,439,90,406,82,407,76,440,84,476,98,525,130"/>
+<area shape="rect" id="Node000003" href="$json_8hpp.html#a4727389421a40f8268125db6bedb10d4" title=" " alt="" coords="351,111,406,137"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="509,149,406,131,407,126,510,144"/>
+<area shape="rect" id="Node000004" href="$classmap__editor_1_1_map_editor.html#a172dd005ff57c703aeb0922f8488b946" title=" " alt="" coords="283,161,475,201"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="509,163,475,168,474,163,509,157"/>
+<area shape="rect" id="Node000012" href="$classmap__editor_1_1_map_editor.html#ae34291cb0bc8d8f6a59ab2241473e0c2" title=" " alt="" coords="285,225,473,265"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="527,178,503,198,476,216,450,228,448,223,473,211,500,193,524,174"/>
+<area shape="rect" id="Node000005" href="$classmap__editor_1_1_map_editor.html#a26c184f8300f35b9bbf7fa55d3d2e16e" title=" " alt="" coords="33,5,207,45"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="287,156,281,151,263,128,256,104,250,81,233,59,206,44,209,39,236,55,255,79,262,102,268,125,285,147,291,152"/>
+<area shape="rect" id="Node000006" href="$classmap__editor_1_1_map_editor.html#ab4e5da6a81a9670ccd0f969f809bf99a" title=" " alt="" coords="15,70,225,95"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="294,158,281,152,267,141,257,130,248,120,233,110,201,98,203,93,236,106,251,116,261,126,270,137,284,147,297,153"/>
+<area shape="rect" id="Node000007" href="$classmap__editor_1_1_map_editor.html#a88ec03fa9168494ce6ebdb6a1e5cb287" title=" " alt="" coords="15,119,225,145"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="269,163,187,147,188,142,270,158"/>
+<area shape="rect" id="Node000008" href="$classmap__editor_1_1_map_editor.html#acf62faf088de3a6dfc68afd6d435edf5" title=" " alt="" coords="16,169,224,194"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="269,184,224,184,224,179,269,179"/>
+<area shape="rect" id="Node000009" href="$classmap__editor_1_1_map_editor.html#a496357bb8e26e622c3070138a360f535" title=" " alt="" coords="23,219,217,259"/>
+<area shape="poly" id="edge9_Node000004_Node000009" title=" " alt="" coords="275,207,211,221,210,216,274,202"/>
+<area shape="rect" id="Node000010" href="$classmap__editor_1_1_map_editor.html#a8080ceaeeae5bda244806103e3bc47c6" title=" " alt="" coords="5,283,235,309"/>
+<area shape="poly" id="edge10_Node000004_Node000010" title=" " alt="" coords="293,210,284,215,270,229,261,244,252,259,236,273,208,286,206,281,233,268,248,255,257,241,265,226,281,211,291,205"/>
+<area shape="rect" id="Node000011" href="$classmap__editor_1_1_map_editor.html#ab7d5db583f24cb7c2c2f3e437f6251de" title=" " alt="" coords="24,333,216,373"/>
+<area shape="poly" id="edge11_Node000004_Node000011" title=" " alt="" coords="290,211,285,215,273,228,267,241,262,268,256,296,249,310,236,323,218,336,215,332,233,319,244,307,251,294,256,267,262,239,269,225,281,211,286,207"/>
+</map>

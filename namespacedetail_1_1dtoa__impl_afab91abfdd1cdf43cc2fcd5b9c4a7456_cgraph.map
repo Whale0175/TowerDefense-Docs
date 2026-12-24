@@ -1,0 +1,7 @@
+<map id="detail::dtoa_impl::format_buffer" name="detail::dtoa_impl::format_buffer">
+<area shape="rect" id="Node000001" title="prettify v = buf * 10^decimal_exponent" alt="" coords="5,29,131,69"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="35,30,33,20,38,11,50,5,68,3,89,6,100,13,97,17,87,11,68,8,52,10,42,15,38,21,40,28"/>
+<area shape="rect" id="Node000002" href="$namespacedetail_1_1dtoa__impl.html#aec9f6655c3b629aeb0e8c887aea5da87" title="appends a decimal representation of e to buf" alt="" coords="179,29,304,69"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="131,47,165,47,165,52,131,52"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="208,30,206,20,212,11,223,5,241,3,262,6,273,13,270,17,260,11,241,8,225,10,215,15,212,21,213,28"/>
+</map>

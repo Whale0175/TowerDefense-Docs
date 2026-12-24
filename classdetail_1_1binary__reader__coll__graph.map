@@ -1,0 +1,15 @@
+<map id="detail::binary_reader&lt; BasicJsonType, InputAdapterType, SAX &gt;" name="detail::binary_reader&lt; BasicJsonType, InputAdapterType, SAX &gt;">
+<area shape="rect" id="Node000001" title="deserialization of CBOR, MessagePack, and UBJSON values" alt="" coords="959,62,1161,117"/>
+<area shape="rect" id="Node000002" href="$classdetail_1_1parser.html" title="syntax analysis" alt="" coords="711,69,881,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="895,87,958,87,958,92,895,92"/>
+<area shape="rect" id="Node000003" href="$classdetail_1_1lexer.html" title="lexical analysis" alt="" coords="437,69,608,109"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="622,87,711,87,711,92,622,92"/>
+<area shape="rect" id="Node000004" href="$classdetail_1_1lexer__base.html" title=" " alt="" coords="201,5,336,45"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="350,43,414,59,445,67,443,72,413,64,349,48"/>
+<area shape="rect" id="Node000005" href="$structdetail_1_1char__traits.html" title=" " alt="" coords="207,69,330,109"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="344,87,437,87,437,92,344,92"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="5,69,152,109"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="166,87,207,87,207,92,166,92"/>
+<area shape="rect" id="Node000007" href="$structdetail_1_1position__t.html" title="struct to capture the start position of the current token" alt="" coords="210,134,327,159"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="340,130,413,115,445,107,447,112,414,120,341,136"/>
+</map>

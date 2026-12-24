@@ -1,0 +1,13 @@
+<map id="map_editor.MapEditor.on_drag" name="map_editor.MapEditor.on_drag">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,71,204,97"/>
+<area shape="rect" id="Node000002" href="$classmap__editor_1_1_map_editor.html#a3d62f9bf686f4e63360593e34788eb7a" title=" " alt="" coords="252,42,453,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,70,238,66,239,71,204,75"/>
+<area shape="rect" id="Node000006" href="$classmap__editor_1_1_map_editor.html#aef01ad81f38d84e9751f9981bec28e7f" title=" " alt="" coords="267,92,438,132"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="204,93,254,98,253,104,204,98"/>
+<area shape="rect" id="Node000003" href="$classmap__editor_1_1_map_editor.html#ae055cc5197a605df96798a2ab7fb97d6" title=" " alt="" coords="501,13,713,38"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="453,40,488,36,488,42,454,46"/>
+<area shape="rect" id="Node000005" href="$classmap__editor_1_1_map_editor.html#a7e2a74f53efedf8798bcbc4c83442bea" title=" " alt="" coords="511,63,703,103"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="454,63,498,68,498,73,453,68"/>
+<area shape="rect" id="Node000004" href="$classmap__editor_1_1_map_editor.html#a90b7537846420752425d0c17ac70d80e" title=" " alt="" coords="761,5,953,45"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="714,23,748,23,748,28,714,28"/>
+</map>

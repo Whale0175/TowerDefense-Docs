@@ -1,0 +1,12 @@
+<map id="erase" name="erase">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,46,60,72"/>
+<area shape="rect" id="Node000002" href="$json_8hpp.html#a10f838a4c23b8c04fa6d7d5af60768ab" title=" " alt="" coords="211,22,264,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="46,44,73,24,107,7,131,3,155,4,199,15,197,20,154,9,131,8,109,12,76,28,50,48"/>
+<area shape="rect" id="Node000003" href="$json_8hpp.html#a7e2cfb21be9900541239dfeb047c9312" title=" " alt="" coords="216,72,259,97"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="61,68,108,82,157,86,202,85,202,90,157,91,108,87,59,73"/>
+<area shape="rect" id="Node000004" href="$json_8hpp.html#ae57ff6dd1cb4dc347b892dfa87ea6613" title=" " alt="" coords="108,46,163,72"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="60,56,94,56,94,62,60,62"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="162,50,197,42,198,47,163,55"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="163,63,203,73,202,78,162,68"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="117,47,114,38,116,28,123,22,135,20,150,23,156,31,152,35,147,27,135,25,125,27,120,31,119,37,122,45"/>
+</map>

@@ -1,0 +1,16 @@
+<map id="detail::lexer::scan_string" name="detail::lexer::scan_string">
+<area shape="rect" id="Node000001" title="scan a string literal" alt="" coords="5,90,131,130"/>
+<area shape="rect" id="Node000002" href="$classdetail_1_1lexer.html#ad59cacf0fdfe48d78b218e49da85797b" title="add a character to token_buffer" alt="" coords="353,12,472,37"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,88,124,50,149,32,178,18,219,8,261,4,340,8,339,13,261,9,219,13,180,23,152,36,127,54,88,91"/>
+<area shape="rect" id="Node000003" href="$classdetail_1_1lexer.html#a558196cb9fc24015d009969c9df8707b" title=" " alt="" coords="355,97,470,123"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="131,107,341,107,341,113,131,113"/>
+<area shape="rect" id="Node000004" href="$classdetail_1_1lexer.html#a10530239775d94248e99f235a3d144b3" title="get codepoint from 4 hex characters following \u" alt="" coords="185,147,299,187"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="130,127,173,142,171,147,128,132"/>
+<area shape="rect" id="Node000005" href="$classdetail_1_1lexer.html#a505c0c6842a668fc4e9f07dca49b91e9" title="check if the next byte(s) are inside a given range" alt="" coords="181,33,303,73"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="128,87,167,74,169,79,130,92"/>
+<area shape="rect" id="Node000006" href="$classdetail_1_1lexer.html#a049f7268496ebdbb16573a5ef1bc96b7" title="reset token_buffer; current character is beginning of token" alt="" coords="179,212,305,237"/>
+<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="92,128,131,162,180,197,193,204,191,209,177,201,128,167,88,132"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="299,145,360,125,362,130,301,150"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="303,40,339,34,340,39,304,45"/>
+<area shape="poly" id="edge7_Node000005_Node000003" title=" " alt="" coords="303,70,362,90,360,95,301,75"/>
+</map>

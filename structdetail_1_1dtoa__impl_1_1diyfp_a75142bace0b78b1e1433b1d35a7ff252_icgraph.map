@@ -1,0 +1,14 @@
+<map id="detail::dtoa_impl::diyfp::sub" name="detail::dtoa_impl::diyfp::sub">
+<area shape="rect" id="Node000001" title="returns x &#45; y" alt="" coords="525,47,651,87"/>
+<area shape="rect" id="Node000002" href="$namespacedetail_1_1dtoa__impl.html#ae877aa13ab872c99a1c614e5e1524807" title=" " alt="" coords="352,47,477,87"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="511,69,478,69,478,64,511,64"/>
+<area shape="poly" id="edge7_Node000002_Node000002" title=" " alt="" coords="444,35,433,28,415,25,398,27,389,32,385,38,387,46,382,47,380,37,385,28,397,22,415,20,435,23,446,30"/>
+<area shape="rect" id="Node000003" href="$namespacedetail_1_1dtoa__impl.html#ad549352ed1a9676a092d143a2daa3dee" title=" " alt="" coords="179,47,304,87"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="338,69,304,69,304,64,338,64"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="270,35,260,28,241,25,225,27,215,32,212,38,213,46,208,47,206,37,212,28,223,22,241,20,262,23,273,30"/>
+<area shape="rect" id="Node000004" href="$namespacedetail_1_1dtoa__impl.html#abdf6bc05c54068a5930f66c2e803e8b8" title=" " alt="" coords="5,5,131,45"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="164,51,130,43,131,38,166,46"/>
+<area shape="rect" id="Node000005" href="$namespacedetail.html#a3f0588f1a546b169113e6e1e293168f4" title="generates a decimal representation of the floating&#45;point number value in [first, last)." alt="" coords="13,94,123,119"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="166,87,124,97,123,91,165,82"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="98,84,90,76,68,73,50,75,40,79,38,85,44,92,39,95,33,86,36,76,48,70,68,67,92,71,102,80"/>
+</map>

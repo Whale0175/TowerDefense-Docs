@@ -1,0 +1,14 @@
+<map id="Game::getTowerPlacementError" name="Game::getTowerPlacementError">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,93,212,119"/>
+<area shape="rect" id="Node000002" href="$class_map.html#ac70b9b9c1b535d7b2e7efa4e6b1a5f1e" title=" " alt="" coords="294,5,389,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,91,293,33,295,38,144,96"/>
+<area shape="rect" id="Node000003" href="$class_map.html#aef59e416f1712b1acc5f49a32c0cbcc2" title=" " alt="" coords="471,31,569,56"/>
+<area shape="poly" id="edge7_Node000001_Node000003" title=" " alt="" coords="192,91,457,50,458,55,193,96"/>
+<area shape="rect" id="Node000004" href="$_tower_data_8h.html#a4da02c8fb7d665ca0c7271063606163d" title=" " alt="" coords="260,131,423,156"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="189,116,249,126,248,131,188,121"/>
+<area shape="rect" id="Node000005" href="$_tower_data_8h.html#ab0ee1bd8b14dc11d1bc6736abe554c63" title=" " alt="" coords="262,204,421,229"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="138,116,302,196,300,200,135,121"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="389,22,457,32,456,37,389,27"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="312,132,305,122,309,113,321,106,341,104,366,108,376,116,373,120,364,112,341,109,322,111,313,116,311,122,316,129"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="312,205,305,196,309,186,321,180,341,177,366,181,376,190,373,194,364,186,341,183,322,185,313,189,311,195,316,202"/>
+</map>

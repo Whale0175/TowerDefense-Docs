@@ -1,0 +1,18 @@
+<map id="Game::findWallPlacement" name="Game::findWallPlacement">
+<area shape="rect" id="Node000001" title=" " alt="" coords="867,80,1040,105"/>
+<area shape="rect" id="Node000002" href="$class_game.html#af157e2b1fc0d4171b2afc4edddf0a646" title=" " alt="" coords="669,55,819,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="852,83,818,79,819,74,853,78"/>
+<area shape="rect" id="Node000006" href="$class_game.html#aff4cc4c06ff9fdad4126ec50c413a7c4" title=" " alt="" coords="433,105,621,131"/>
+<area shape="poly" id="edge9_Node000001_Node000006" title=" " alt="" coords="853,101,622,115,621,110,853,96"/>
+<area shape="rect" id="Node000003" href="$class_game.html#a79f698dda206dd7a9bed28b3f88bdc38" title=" " alt="" coords="235,55,385,80"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="656,70,385,70,385,65,656,65"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="676,86,583,108,582,103,675,81"/>
+<area shape="rect" id="Node000007" href="$class_game.html#a15ddd769261d923827a3cdf41499c843" title=" " alt="" coords="259,5,361,31"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="655,56,621,51,361,25,361,19,622,46,656,51"/>
+<area shape="rect" id="Node000004" href="$class_game.html#a1ab78f5ed0d5ea879157357cf2fb2afa" title=" " alt="" coords="104,31,187,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="221,57,187,52,187,47,221,52"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,31,56,56"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="90,46,56,46,56,41,90,41"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="458,105,365,83,366,77,459,100"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="246,30,188,40,187,34,245,25"/>
+</map>
